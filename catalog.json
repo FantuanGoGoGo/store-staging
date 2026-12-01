@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "revision": 82,
+  "revision": 83,
   "revoked": [
     "showa",
     "citypop",
@@ -20,8 +20,8 @@
     "Material"
   ],
   "picks": [
-    "crayon",
     "volcano",
+    "crayon",
     "pillowfight",
     "purl",
     "gramps",
