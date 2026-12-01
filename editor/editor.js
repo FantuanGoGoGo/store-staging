@@ -1093,7 +1093,7 @@
   /** The top bar's word on the sign-in: the way in, the way out, or that the site is read-only. */
   function signedAs() {
     const st = WEB.auth.state();
-    if (st === 'in') return h('button', { class: 'btn', type: 'button', id: 'signout', onclick: () => { WEB.auth.signOut(); renderAll(); toast(L('已退出登录', 'Signed out', "Abgemeldet")); } }, L('退出登录', 'Sign out', "Abmelden"));
+    if (st === 'in') return h('button', { class: 'btn', type: 'button', id: 'signout', onclick: () => { WEB.auth.signOut(); renderAll(); signInDialog(); } }, L('退出登录', 'Sign out', "Abmelden"));
     if (st === 'out') return h('button', { class: 'btn soft', type: 'button', id: 'signin', onclick: signInDialog }, L('登录', 'Sign in', "Anmelden"));
     if (st === 'none') return h('span', { class: 'pill warn', id: 'readonly', title: L('这个网站没有设置登录：能看、能预览，不能保存和发布', 'No sign-in is set up on this site: it can be seen and previewed, not saved or published', "Auf dieser Website ist keine Anmeldung eingerichtet: ansehen und Vorschau ja, speichern und veröffentlichen nein") }, L('只读', 'Read-only', "Nur lesen"));
     return null;
@@ -1129,6 +1129,8 @@
       pass.value = '';
       if (ok) {
         clearInterval(timer);
+        $('dialog').oncancel = null;
+        document.body.classList.remove('locked');
         closeDialog();
         renderAll();
         toast(L('已登录：可以保存和发布了', 'Signed in: saving and publishing are on', "Angemeldet: Speichern und Veröffentlichen sind möglich"));
@@ -1139,14 +1141,17 @@
       pass.focus();
     } },
     h('div', { class: 'd-sec d-head' }, h('h1', null, signIn()),
-      h('p', null, L('登录后才能保存和发布。不登录也能看、能预览，只是改不了。', 'Sign in to save and publish. Without it everything can be seen and previewed, and nothing changed.', "Zum Speichern und Veröffentlichen anmelden. Ohne Anmeldung lässt sich alles ansehen und in der Vorschau prüfen, aber nichts ändern."))),
+      h('p', null, L('请输入用户名和密码打开这个后台。', 'Enter the user name and password to open the editor.', "Benutzername und Passwort eingeben, um den Editor zu öffnen."))),
     h('div', { class: 'd-sec' },
       h('label', { class: 'field' }, L('用户名', 'User name', "Benutzername"), user),
       h('label', { class: 'field' }, L('密码', 'Password', "Passwort"), pass),
       says),
     h('div', { class: 'd-sec d-foot' }, h('span', { class: 'spacer' }),
-      h('button', { class: 'btn', type: 'button', id: 'signin:skip', onclick: () => { clearInterval(timer); closeDialog(); } }, L('只看不改', 'Look only', "Nur ansehen")), go));
-    openDialog(form);
+      go));
+    // (Where the site has a sign-in it is the only way in: no button round it, Escape does not close it, and the
+    // page behind is not shown until it is passed. This keeps the page shut, not the site's files: those are public.)
+    openDialog(form).oncancel = (e) => e.preventDefault();
+    document.body.classList.add('locked');
     wait();
     user.focus();
   }

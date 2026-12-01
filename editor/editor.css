@@ -313,6 +313,8 @@ pre.log { margin: 0; font-size: 11px; background: #F6F7F9; border-radius: 8px; p
 
 /* the static site (export_static.py --editor): its sign-in, and a history with staging alone */
 .signin { display: flex; flex-direction: column; }
+body.locked > .app, body.locked > .toast { visibility: hidden; }
+body.locked .dialog::backdrop { background: #1e2128; }
 .signin .field input { height: 42px; font-size: 15px; }
 .note.bad { color: var(--bad); min-height: 18px; }
 .hist.one { grid-template-columns: minmax(0, 1fr); }
