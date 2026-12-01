@@ -1,0 +1,18 @@
+{
+ "python": [
+  "build_store.py",
+  "publish_store.py",
+  "search_rules.py",
+  "shelf.py",
+  "store_editor.py",
+  "web_backend.py"
+ ],
+ "inputs": [
+  "catalog.src.json",
+  "pricing.json",
+  "ranking.json",
+  "promo.json",
+  "search.json",
+  "built.json"
+ ]
+}

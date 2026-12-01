@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' https://cdn.jsdelivr.net/pyodide/v0.29.5/full/ 'wasm-unsafe-eval'; style-src 'self' 'unsafe-inline'; img-src 'self'; connect-src 'self' https://cdn.jsdelivr.net/pyodide/v0.29.5/full/ https://api.github.com/repos/FantuanGoGoGo/store-staging/; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="no-referrer">
+<title>Theme store order</title>
+<link rel="stylesheet" href="editor.css">
+</head>
+<body>
+<div id="app" class="app">
+  <header class="top" id="top"></header>
+  <div class="body">
+    <nav class="nav" id="nav" aria-label="Places in the store"></nav>
+    <main class="main" id="main"></main>
+    <aside class="preview" id="preview" aria-label="Phone preview"></aside>
+  </div>
+</div>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<dialog id="dialog" class="dialog"></dialog>
+<script src="web.js"></script>
+<script src="editor.js"></script>
+</body>
+</html>

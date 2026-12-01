@@ -1,0 +1,1514 @@
+{
+  "_doc": "The themes themselves: what each is, its group, its pack (docs/xcore/theme-store-solution.md §3.1). Prices, order and badges are in pricing.json, ranking.json and promo.json.",
+  "format": 1,
+  "revision": 19,
+  "revoked": [
+    "showa",
+    "citypop",
+    "neonstreet"
+  ],
+  "themes": [
+    {
+      "id": "newyear",
+      "title": "New Year",
+      "moving": "Fireworks go off and confetti falls.",
+      "tagline": "Midnight over the skyline, in black and gold.",
+      "group": "Holidays",
+      "dark": true,
+      "pack": true,
+      "holiday": {
+        "day": "01-01",
+        "lead": 6,
+        "tail": 2
+      },
+      "added": "2026-11-20"
+    },
+    {
+      "id": "lunar",
+      "title": "Lunar New Year",
+      "tagline": "Lanterns and plum blossom. Your icons become red envelopes.",
+      "group": "Holidays",
+      "dark": true,
+      "pack": true,
+      "holiday": {
+        "days": [
+          "2027-02-06",
+          "2028-01-26",
+          "2029-02-13",
+          "2030-02-03",
+          "2031-01-23"
+        ],
+        "lead": 14,
+        "tail": 14
+      },
+      "added": "2026-11-19"
+    },
+    {
+      "id": "mardigras",
+      "title": "Mardi Gras",
+      "tagline": "A feathered mask, beads, and the parade's three colours.",
+      "group": "Holidays",
+      "dark": true,
+      "pack": true,
+      "holiday": {
+        "days": [
+          "2027-02-09",
+          "2028-02-29",
+          "2029-02-13",
+          "2030-03-05",
+          "2031-02-25"
+        ],
+        "lead": 14,
+        "tail": 0
+      },
+      "added": "2026-11-20"
+    },
+    {
+      "id": "valentine",
+      "title": "Valentine's Day",
+      "moving": "Hearts float up.",
+      "tagline": "Paper hearts on strings, soft as a card someone made you.",
+      "group": "Holidays",
+      "pack": true,
+      "holiday": {
+        "day": "02-14",
+        "lead": 14,
+        "tail": 0
+      },
+      "added": "2026-11-20"
+    },
+    {
+      "id": "stpatrick",
+      "title": "St. Patrick's Day",
+      "tagline": "Green hills, a rainbow, and the pot of gold at its end.",
+      "group": "Holidays",
+      "pack": true,
+      "holiday": {
+        "day": "03-17",
+        "lead": 14,
+        "tail": 0
+      },
+      "added": "2026-11-20"
+    },
+    {
+      "id": "easter",
+      "title": "Easter",
+      "tagline": "Painted eggs hidden in the grass. A rabbit knows where.",
+      "group": "Holidays",
+      "pack": true,
+      "holiday": {
+        "days": [
+          "2027-03-28",
+          "2028-04-16",
+          "2029-04-01",
+          "2030-04-21",
+          "2031-04-13"
+        ],
+        "lead": 21,
+        "tail": 1
+      },
+      "added": "2026-11-20"
+    },
+    {
+      "id": "cincodemayo",
+      "title": "Cinco de Mayo",
+      "tagline": "Papel picado over cactus and a desert sun.",
+      "group": "Holidays",
+      "pack": true,
+      "holiday": {
+        "day": "05-05",
+        "lead": 10,
+        "tail": 0
+      },
+      "added": "2026-11-20"
+    },
+    {
+      "id": "mothersday",
+      "title": "Mother's Day",
+      "moving": "Petals fall.",
+      "tagline": "Carnations tied with a ribbon.",
+      "group": "Holidays",
+      "pack": true,
+      "holiday": {
+        "days": [
+          "2027-05-09",
+          "2028-05-14",
+          "2029-05-13",
+          "2030-05-12",
+          "2031-05-11"
+        ],
+        "lead": 14,
+        "tail": 0
+      },
+      "added": "2026-11-20"
+    },
+    {
+      "id": "pride",
+      "title": "Pride",
+      "tagline": "Six ribbons of colour across a white page.",
+      "group": "Holidays",
+      "pack": true,
+      "holiday": {
+        "day": "06-01",
+        "lead": 7,
+        "tail": 29
+      },
+      "added": "2026-11-20"
+    },
+    {
+      "id": "juneteenth",
+      "title": "Juneteenth",
+      "tagline": "A gold star rising over red, black and green.",
+      "group": "Holidays",
+      "dark": true,
+      "pack": true,
+      "holiday": {
+        "day": "06-19",
+        "lead": 10,
+        "tail": 0
+      },
+      "added": "2026-11-20"
+    },
+    {
+      "id": "july4",
+      "title": "Independence Day",
+      "moving": "Fireworks go off.",
+      "tagline": "Fireworks and bunting. You know the colours.",
+      "group": "Holidays",
+      "dark": true,
+      "pack": true,
+      "holiday": {
+        "day": "07-04",
+        "lead": 14,
+        "tail": 1
+      },
+      "added": "2026-11-20"
+    },
+    {
+      "id": "halloween",
+      "title": "Halloween",
+      "moving": "Bats fly under twinkling stars.",
+      "tagline": "A big moon, a few bats, and pumpkins lit from inside.",
+      "group": "Holidays",
+      "dark": true,
+      "pack": true,
+      "holiday": {
+        "day": "10-31",
+        "lead": 30,
+        "tail": 0
+      },
+      "added": "2026-11-20"
+    },
+    {
+      "id": "muertos",
+      "title": "Día de los Muertos",
+      "moving": "Marigold petals fall.",
+      "tagline": "A painted calavera among marigolds and candles.",
+      "group": "Holidays",
+      "dark": true,
+      "pack": true,
+      "holiday": {
+        "day": "11-01",
+        "lead": 10,
+        "tail": 1
+      },
+      "added": "2026-11-20"
+    },
+    {
+      "id": "diwali",
+      "title": "Diwali",
+      "moving": "Sparks glimmer.",
+      "tagline": "Oil lamps set out before a rangoli.",
+      "group": "Holidays",
+      "dark": true,
+      "pack": true,
+      "holiday": {
+        "days": [
+          "2027-10-29",
+          "2028-10-17",
+          "2029-11-05",
+          "2030-10-26",
+          "2031-11-14"
+        ],
+        "lead": 14,
+        "tail": 2
+      },
+      "added": "2026-11-20"
+    },
+    {
+      "id": "thanksgiving",
+      "title": "Thanksgiving",
+      "moving": "Leaves fall.",
+      "tagline": "A turkey among pumpkins and maple leaves, in harvest colours.",
+      "group": "Holidays",
+      "pack": true,
+      "holiday": {
+        "days": [
+          "2026-11-26",
+          "2027-11-25",
+          "2028-11-23",
+          "2029-11-22",
+          "2030-11-28",
+          "2031-11-27"
+        ],
+        "lead": 21,
+        "tail": 1
+      },
+      "added": "2026-11-20"
+    },
+    {
+      "id": "hanukkah",
+      "title": "Hanukkah",
+      "moving": "Stars twinkle.",
+      "tagline": "Eight lights in deep blue and silver, and the one that lights them.",
+      "group": "Holidays",
+      "dark": true,
+      "pack": true,
+      "holiday": {
+        "days": [
+          "2026-12-04",
+          "2027-12-24",
+          "2028-12-12",
+          "2029-12-01",
+          "2030-12-20",
+          "2031-12-09"
+        ],
+        "lead": 14,
+        "tail": 8
+      },
+      "added": "2026-11-20"
+    },
+    {
+      "id": "christmas",
+      "title": "Christmas",
+      "moving": "Snow falls.",
+      "tagline": "Pine green, deep red, and snow settling on the hills.",
+      "group": "Holidays",
+      "pack": true,
+      "holiday": {
+        "day": "12-25",
+        "lead": 30,
+        "tail": 1
+      },
+      "added": "2026-11-19"
+    },
+    {
+      "id": "alabama",
+      "title": "Alabama",
+      "tagline": "The moon rocket at Huntsville, standing over pines and cotton.",
+      "group": "50 States",
+      "pack": true,
+      "state": "AL",
+      "added": "2026-11-20"
+    },
+    {
+      "id": "alaska",
+      "title": "Alaska",
+      "tagline": "Northern lights on a white mountain. A moose crosses the ice.",
+      "group": "50 States",
+      "dark": true,
+      "pack": true,
+      "state": "AK",
+      "added": "2026-11-20"
+    },
+    {
+      "id": "arizona",
+      "title": "Arizona",
+      "tagline": "Saguaros holding the last of a desert sunset.",
+      "group": "50 States",
+      "pack": true,
+      "state": "AZ",
+      "added": "2026-11-20"
+    },
+    {
+      "id": "arkansas",
+      "title": "Arkansas",
+      "tagline": "Hawksbill Crag, out over an Ozark valley in fall.",
+      "group": "50 States",
+      "pack": true,
+      "state": "AR",
+      "added": "2026-11-20"
+    },
+    {
+      "id": "california",
+      "title": "California",
+      "tagline": "The red bridge at golden hour, poppies in front.",
+      "group": "50 States",
+      "pack": true,
+      "state": "CA",
+      "added": "2026-11-20"
+    },
+    {
+      "id": "colorado",
+      "title": "Colorado",
+      "tagline": "Two maroon peaks, a lake, and aspens gone gold.",
+      "group": "50 States",
+      "pack": true,
+      "state": "CO",
+      "added": "2026-11-20"
+    },
+    {
+      "id": "connecticut",
+      "title": "Connecticut",
+      "tagline": "A whaling ship at the seaport, masts above the fall maples.",
+      "group": "50 States",
+      "pack": true,
+      "state": "CT",
+      "added": "2026-11-20"
+    },
+    {
+      "id": "delaware",
+      "title": "Delaware",
+      "tagline": "Dawn at the breakwater light. Horseshoe crabs on wet sand.",
+      "group": "50 States",
+      "pack": true,
+      "state": "DE",
+      "added": "2026-11-20"
+    },
+    {
+      "id": "florida",
+      "title": "Florida",
+      "tagline": "An alligator on a sandbar. The flamingos keep their distance.",
+      "group": "50 States",
+      "pack": true,
+      "state": "FL",
+      "added": "2026-11-20"
+    },
+    {
+      "id": "georgia",
+      "title": "Georgia",
+      "tagline": "Ripe peaches on the bough, orchard rows on red clay.",
+      "group": "50 States",
+      "pack": true,
+      "state": "GA",
+      "added": "2026-11-20"
+    },
+    {
+      "id": "hawaii",
+      "title": "Hawaii",
+      "tagline": "A volcano glowing at dusk behind green cliffs and a waterfall.",
+      "group": "50 States",
+      "pack": true,
+      "state": "HI",
+      "added": "2026-11-20"
+    },
+    {
+      "id": "idaho",
+      "title": "Idaho",
+      "tagline": "The Sawtooths at dawn and, yes, a sack of potatoes.",
+      "group": "50 States",
+      "pack": true,
+      "state": "ID",
+      "added": "2026-11-20"
+    },
+    {
+      "id": "illinois",
+      "title": "Illinois",
+      "tagline": "The lakefront at dusk: the skyline, the wheel, a few sails.",
+      "group": "50 States",
+      "dark": true,
+      "pack": true,
+      "state": "IL",
+      "added": "2026-11-20"
+    },
+    {
+      "id": "indiana",
+      "title": "Indiana",
+      "tagline": "A hoop on a red barn and a dirt court in the corn.",
+      "group": "50 States",
+      "pack": true,
+      "state": "IN",
+      "added": "2026-11-20"
+    },
+    {
+      "id": "iowa",
+      "title": "Iowa",
+      "tagline": "A red barn, a silo, and corn as far as evening.",
+      "group": "50 States",
+      "pack": true,
+      "state": "IA",
+      "added": "2026-11-20"
+    },
+    {
+      "id": "kansas",
+      "title": "Kansas",
+      "tagline": "Sunflowers to the horizon under tall clouds.",
+      "group": "50 States",
+      "pack": true,
+      "state": "KS",
+      "added": "2026-11-20"
+    },
+    {
+      "id": "kentucky",
+      "title": "Kentucky",
+      "tagline": "Two horses and white plank fences in the bluegrass.",
+      "group": "50 States",
+      "pack": true,
+      "state": "KY",
+      "added": "2026-11-20"
+    },
+    {
+      "id": "louisiana",
+      "title": "Louisiana",
+      "tagline": "A brown pelican on a piling, cypresses hung with moss.",
+      "group": "50 States",
+      "pack": true,
+      "state": "LA",
+      "added": "2026-11-20"
+    },
+    {
+      "id": "maine",
+      "title": "Maine",
+      "tagline": "A lighthouse on the rocks at dusk, lobster buoys below.",
+      "group": "50 States",
+      "pack": true,
+      "state": "ME",
+      "added": "2026-11-20"
+    },
+    {
+      "id": "maryland",
+      "title": "Maryland",
+      "tagline": "A cottage lighthouse on the Chesapeake, and one blue crab.",
+      "group": "50 States",
+      "pack": true,
+      "state": "MD",
+      "added": "2026-11-20"
+    },
+    {
+      "id": "massachusetts",
+      "title": "Massachusetts",
+      "tagline": "A shingled windmill on the Cape. Offshore, a whale's tail.",
+      "group": "50 States",
+      "pack": true,
+      "state": "MA",
+      "added": "2026-11-20"
+    },
+    {
+      "id": "michigan",
+      "title": "Michigan",
+      "tagline": "The big bridge over the straits, a freighter passing under.",
+      "group": "50 States",
+      "pack": true,
+      "state": "MI",
+      "added": "2026-11-20"
+    },
+    {
+      "id": "minnesota",
+      "title": "Minnesota",
+      "tagline": "A loon on a moonlit lake, and a cabin with the light on.",
+      "group": "50 States",
+      "dark": true,
+      "pack": true,
+      "state": "MN",
+      "added": "2026-11-20"
+    },
+    {
+      "id": "mississippi",
+      "title": "Mississippi",
+      "tagline": "A riverboat at sunset, magnolias in bloom on the bank.",
+      "group": "50 States",
+      "pack": true,
+      "state": "MS",
+      "added": "2026-11-20"
+    },
+    {
+      "id": "missouri",
+      "title": "Missouri",
+      "tagline": "The arch over the riverfront at dusk, a steamer going by.",
+      "group": "50 States",
+      "dark": true,
+      "pack": true,
+      "state": "MO",
+      "added": "2026-11-20"
+    },
+    {
+      "id": "montana",
+      "title": "Montana",
+      "tagline": "Banded peaks over a turquoise lake. One mountain goat.",
+      "group": "50 States",
+      "pack": true,
+      "state": "MT",
+      "added": "2026-11-20"
+    },
+    {
+      "id": "nebraska",
+      "title": "Nebraska",
+      "tagline": "A chimney of rock at sunset, cranes overhead, a wagon going west.",
+      "group": "50 States",
+      "pack": true,
+      "state": "NE",
+      "added": "2026-11-20"
+    },
+    {
+      "id": "nevada",
+      "title": "Nevada",
+      "tagline": "The welcome sign lit up at dusk, a Joshua tree for company.",
+      "group": "50 States",
+      "pack": true,
+      "state": "NV",
+      "added": "2026-11-20"
+    },
+    {
+      "id": "new_hampshire",
+      "title": "New Hampshire",
+      "tagline": "The Old Man of the Mountain over fall woods and a covered bridge.",
+      "group": "50 States",
+      "pack": true,
+      "state": "NH",
+      "added": "2026-11-20"
+    },
+    {
+      "id": "new_jersey",
+      "title": "New Jersey",
+      "tagline": "The pier's Ferris wheel at sunset, umbrellas on the sand.",
+      "group": "50 States",
+      "pack": true,
+      "state": "NJ",
+      "added": "2026-11-20"
+    },
+    {
+      "id": "new_mexico",
+      "title": "New Mexico",
+      "tagline": "An adobe house hung with red chiles, balloons in the sky.",
+      "group": "50 States",
+      "pack": true,
+      "state": "NM",
+      "added": "2026-11-20"
+    },
+    {
+      "id": "new_york",
+      "title": "New York",
+      "tagline": "The skyline at dusk, the stone bridge, the statue in the harbor.",
+      "group": "50 States",
+      "dark": true,
+      "pack": true,
+      "state": "NY",
+      "added": "2026-11-20"
+    },
+    {
+      "id": "north_carolina",
+      "title": "North Carolina",
+      "tagline": "The striped light at Cape Hatteras, with dunes and surf.",
+      "group": "50 States",
+      "pack": true,
+      "state": "NC",
+      "added": "2026-11-20"
+    },
+    {
+      "id": "north_dakota",
+      "title": "North Dakota",
+      "tagline": "Badlands buttes in late light, a bison in the gold grass.",
+      "group": "50 States",
+      "pack": true,
+      "state": "ND",
+      "added": "2026-11-20"
+    },
+    {
+      "id": "ohio",
+      "title": "Ohio",
+      "tagline": "A buckeye branch, and an early biplane over the fields.",
+      "group": "50 States",
+      "pack": true,
+      "state": "OH",
+      "added": "2026-11-20"
+    },
+    {
+      "id": "oklahoma",
+      "title": "Oklahoma",
+      "tagline": "A prairie sunset behind a windmill and an oil derrick.",
+      "group": "50 States",
+      "pack": true,
+      "state": "OK",
+      "added": "2026-11-20"
+    },
+    {
+      "id": "oregon",
+      "title": "Oregon",
+      "tagline": "A snow volcano at sunrise, doubled in the lake. A beaver, too.",
+      "group": "50 States",
+      "pack": true,
+      "state": "OR",
+      "added": "2026-11-20"
+    },
+    {
+      "id": "pennsylvania",
+      "title": "Pennsylvania",
+      "tagline": "The Liberty Bell, with Independence Hall behind it.",
+      "group": "50 States",
+      "pack": true,
+      "state": "PA",
+      "added": "2026-11-20"
+    },
+    {
+      "id": "rhode_island",
+      "title": "Rhode Island",
+      "tagline": "Sailboats racing under the long bridge at golden hour.",
+      "group": "50 States",
+      "pack": true,
+      "state": "RI",
+      "added": "2026-11-20"
+    },
+    {
+      "id": "south_carolina",
+      "title": "South Carolina",
+      "tagline": "A palmetto and a crescent moon over pastel row houses.",
+      "group": "50 States",
+      "dark": true,
+      "pack": true,
+      "state": "SC",
+      "added": "2026-11-20"
+    },
+    {
+      "id": "south_dakota",
+      "title": "South Dakota",
+      "tagline": "Four presidents in granite, above dark pines.",
+      "group": "50 States",
+      "pack": true,
+      "state": "SD",
+      "added": "2026-11-20"
+    },
+    {
+      "id": "tennessee",
+      "title": "Tennessee",
+      "tagline": "A guitar on a rail fence, fireflies, the Smokies behind.",
+      "group": "50 States",
+      "dark": true,
+      "pack": true,
+      "state": "TN",
+      "added": "2026-11-20"
+    },
+    {
+      "id": "texas",
+      "title": "Texas",
+      "tagline": "A longhorn in the bluebonnets under a very wide sky.",
+      "group": "50 States",
+      "pack": true,
+      "state": "TX",
+      "added": "2026-11-20"
+    },
+    {
+      "id": "utah",
+      "title": "Utah",
+      "tagline": "A red stone arch under the Milky Way.",
+      "group": "50 States",
+      "dark": true,
+      "pack": true,
+      "state": "UT",
+      "added": "2026-11-20"
+    },
+    {
+      "id": "vermont",
+      "title": "Vermont",
+      "tagline": "Holsteins, a red sugar house, and maples in full color.",
+      "group": "50 States",
+      "pack": true,
+      "state": "VT",
+      "added": "2026-11-20"
+    },
+    {
+      "id": "virginia",
+      "title": "Virginia",
+      "tagline": "A cardinal on a dogwood bough, the Blue Ridge beyond.",
+      "group": "50 States",
+      "pack": true,
+      "state": "VA",
+      "added": "2026-11-20"
+    },
+    {
+      "id": "washington",
+      "title": "Washington",
+      "tagline": "A glaciered volcano over the islands. Orcas, and a ferry.",
+      "group": "50 States",
+      "pack": true,
+      "state": "WA",
+      "added": "2026-11-20"
+    },
+    {
+      "id": "west_virginia",
+      "title": "West Virginia",
+      "tagline": "The steel arch over the New River Gorge in fall.",
+      "group": "50 States",
+      "pack": true,
+      "state": "WV",
+      "added": "2026-11-20"
+    },
+    {
+      "id": "wisconsin",
+      "title": "Wisconsin",
+      "tagline": "A red dairy barn above a blue lake, cows on the hill.",
+      "group": "50 States",
+      "pack": true,
+      "state": "WI",
+      "added": "2026-11-20"
+    },
+    {
+      "id": "wyoming",
+      "title": "Wyoming",
+      "tagline": "The Tetons over a still lake, an old barn, one bison.",
+      "group": "50 States",
+      "pack": true,
+      "state": "WY",
+      "added": "2026-11-20"
+    },
+    {
+      "id": "football",
+      "title": "Football",
+      "tagline": "Marker lines, number 17 charging with the ball tucked in tight.",
+      "group": "Sports",
+      "pack": true,
+      "added": "2026-11-19"
+    },
+    {
+      "id": "baseball",
+      "title": "Baseball",
+      "tagline": "Marker lines, a pinstriped number 17 mid-swing, the ball already gone.",
+      "group": "Sports",
+      "pack": true,
+      "added": "2026-11-19"
+    },
+    {
+      "id": "golf",
+      "title": "Golf",
+      "tagline": "Marker lines, a full finish, the ball arcing for a far-off flag.",
+      "group": "Sports",
+      "pack": true,
+      "added": "2026-11-20"
+    },
+    {
+      "id": "hockey",
+      "title": "Hockey",
+      "tagline": "Marker lines, ice spraying, number 17's slap shot already gone.",
+      "group": "Sports",
+      "pack": true,
+      "added": "2026-11-20"
+    },
+    {
+      "id": "soccer",
+      "title": "Soccer",
+      "tagline": "Marker lines and number 17 in mid-air, the volley already gone.",
+      "group": "Sports",
+      "pack": true,
+      "added": "2026-11-20"
+    },
+    {
+      "id": "racing",
+      "title": "Racing",
+      "tagline": "Marker lines, number 17 drifting a kart round the last corner.",
+      "group": "Sports",
+      "pack": true,
+      "added": "2026-11-20"
+    },
+    {
+      "id": "streetcourt",
+      "title": "Street Court",
+      "tagline": "Marker lines, number 17 flying for the dunk on an outdoor hoop.",
+      "group": "Sports",
+      "pack": true,
+      "added": "2026-11-27"
+    },
+    {
+      "id": "starry",
+      "title": "Starry Night",
+      "moving": "The painted sky turns.",
+      "tagline": "Swirling brushwork in blue and yellow, after Van Gogh.",
+      "group": "Illustrated",
+      "dark": true,
+      "pack": true,
+      "added": "2026-11-19"
+    },
+    {
+      "id": "cel",
+      "title": "Cel",
+      "moving": "Stars twinkle and birds fly home.",
+      "tagline": "Flat colour, ink outlines, hard shadows. An anime cel.",
+      "group": "Illustrated",
+      "pack": true,
+      "added": "2026-11-19"
+    },
+    {
+      "id": "rubberhose",
+      "title": "Rubber Hose",
+      "moving": "Flowers sway and a bee flies.",
+      "tagline": "A thirties cartoon: bold ink, pie-cut eyes, white gloves.",
+      "group": "Illustrated",
+      "pack": true,
+      "added": "2026-11-25"
+    },
+    {
+      "id": "lowtide",
+      "title": "Low Tide",
+      "moving": "Bubbles rise, seaweed sways, small fish swim by.",
+      "tagline": "A sleepy bus stop on the sea floor. Work later.",
+      "group": "Illustrated",
+      "pack": true,
+      "added": "2026-11-26"
+    },
+    {
+      "id": "pillowfight",
+      "title": "Pillow Fight",
+      "tagline": "A grumpy felt fish swings the first pillow of the day.",
+      "group": "Illustrated",
+      "pack": true,
+      "added": "2026-11-27"
+    },
+    {
+      "id": "purl",
+      "title": "Purl",
+      "tagline": "Knitted cats on a wall in the sun. One more is on its way up.",
+      "group": "Illustrated",
+      "pack": true,
+      "added": "2026-11-27"
+    },
+    {
+      "id": "gramps",
+      "title": "Gramps",
+      "tagline": "Grandpa in a yellow cap, round specs and a clown nose. Big beard.",
+      "group": "Illustrated",
+      "pack": true,
+      "added": "2026-11-27"
+    },
+    {
+      "id": "joyride",
+      "title": "Joyride",
+      "tagline": "A vintage coupe in rainbow patches, racing down a road of color.",
+      "group": "Retro",
+      "pack": true,
+      "added": "2026-11-27"
+    },
+    {
+      "id": "foresttea",
+      "title": "Forest Tea",
+      "tagline": "A little ghost takes tea under giant rainy leaves.",
+      "group": "Illustrated",
+      "pack": true,
+      "added": "2026-11-27"
+    },
+    {
+      "id": "oldtown",
+      "title": "Old Town",
+      "tagline": "Red brick, a lamppost and a vintage car on a quiet street.",
+      "group": "Retro",
+      "pack": true,
+      "added": "2026-11-27"
+    },
+    {
+      "id": "chubby",
+      "title": "Chubby",
+      "moving": "The windmill turns and a kite flies.",
+      "tagline": "Fat outlines, candy colours, a little picture for every app.",
+      "group": "Illustrated",
+      "pack": true,
+      "added": "2026-11-25"
+    },
+    {
+      "id": "crayon",
+      "title": "Crayon",
+      "moving": "Flowers sway and a butterfly flies.",
+      "tagline": "Coloured in with wax crayons, a little over the lines.",
+      "group": "Illustrated",
+      "pack": true,
+      "added": "2026-11-25"
+    },
+    {
+      "id": "mesa",
+      "title": "Mesa",
+      "moving": "A craft skims the sand and birds fly.",
+      "tagline": "A desert in thin ink lines and flat pastel, on cream.",
+      "group": "Illustrated",
+      "pack": true,
+      "added": "2026-11-19"
+    },
+    {
+      "id": "nouveau",
+      "title": "Art Nouveau",
+      "tagline": "Whiplash vines and lilies, the way 1900 drew them.",
+      "group": "Illustrated",
+      "pack": true,
+      "added": "2026-11-20"
+    },
+    {
+      "id": "stained",
+      "title": "Stained glass",
+      "tagline": "Jewel-coloured glass in dark leading, lit from behind.",
+      "group": "Illustrated",
+      "dark": true,
+      "pack": true,
+      "added": "2026-11-20"
+    },
+    {
+      "id": "popart",
+      "title": "Pop art",
+      "tagline": "Comic-book colour with halftone dots and thick ink.",
+      "group": "Illustrated",
+      "pack": true,
+      "added": "2026-11-20"
+    },
+    {
+      "id": "sunshinekid",
+      "title": "Sunshine Kid",
+      "tagline": "A smiling kid with a sunflower, painted thick and bright.",
+      "group": "Illustrated",
+      "pack": true,
+      "added": "2026-11-27"
+    },
+    {
+      "id": "rainbowsea",
+      "title": "Rainbow Sea",
+      "tagline": "A little boat cutting across a sea painted in rainbow bands.",
+      "group": "Illustrated",
+      "pack": true,
+      "added": "2026-11-27"
+    },
+    {
+      "id": "firstflight",
+      "title": "First Flight",
+      "tagline": "A boy in suspenders watches a red plane climb into the clouds.",
+      "group": "Illustrated",
+      "pack": true,
+      "added": "2026-11-27"
+    },
+    {
+      "id": "scootercat",
+      "title": "Scooter Cat",
+      "tagline": "A cat in a leather helmet and goggles scoots down a country road.",
+      "group": "Illustrated",
+      "pack": true,
+      "added": "2026-11-27"
+    },
+    {
+      "id": "volcano",
+      "title": "Volcano",
+      "tagline": "Cut paper: a lava river, a smoking peak and a huge orange moon.",
+      "group": "Illustrated",
+      "dark": true,
+      "pack": true,
+      "added": "2026-11-27"
+    },
+    {
+      "id": "stitchedsea",
+      "title": "Stitched Sea",
+      "tagline": "A sun, gulls and a harbour, every bit of it sewn in thread.",
+      "group": "Illustrated",
+      "dark": true,
+      "pack": true,
+      "added": "2026-11-27"
+    },
+    {
+      "id": "poolday",
+      "title": "Pool Day",
+      "tagline": "A westie in shades on a float. The whole pool, all afternoon.",
+      "group": "Mood",
+      "pack": true,
+      "added": "2026-11-27"
+    },
+    {
+      "id": "liberty",
+      "title": "Lady Liberty",
+      "tagline": "Torch up over the harbor, seven rays in her crown. Printed like an old poster.",
+      "group": "Retro",
+      "dark": true,
+      "pack": true,
+      "added": "2026-11-27"
+    },
+    {
+      "id": "pitstop",
+      "title": "Pit Stop",
+      "tagline": "A desert garage, a stack of tires and an old blue pickup out front.",
+      "group": "Retro",
+      "pack": true,
+      "added": "2026-11-27"
+    },
+    {
+      "id": "lonerider",
+      "title": "Lone Rider",
+      "tagline": "A cowboy rides out at sundown, past the saguaro and the red mesas.",
+      "group": "Retro",
+      "pack": true,
+      "added": "2026-11-27"
+    },
+    {
+      "id": "farout",
+      "title": "Far Out",
+      "tagline": "A ringed planet over a winding road, little rockets on their way. Far out.",
+      "group": "Sci-fi & games",
+      "pack": true,
+      "added": "2026-11-27"
+    },
+    {
+      "id": "coffeebooks",
+      "title": "Coffee & Books",
+      "tagline": "An iced coffee with a heart on top of two good books.",
+      "group": "Mood",
+      "pack": true,
+      "added": "2026-11-27"
+    },
+    {
+      "id": "storybook",
+      "title": "Storybook",
+      "tagline": "A fawn, a fox, a bunny and a butterfly in a meadow drawn in crayon.",
+      "group": "Illustrated",
+      "pack": true,
+      "added": "2026-11-27"
+    },
+    {
+      "id": "snowday",
+      "title": "Snow Day",
+      "tagline": "Snow on a city street, the corner bookshop lit up and warm.",
+      "group": "Illustrated",
+      "pack": true,
+      "added": "2026-11-27"
+    },
+    {
+      "id": "dinodoodle",
+      "title": "Dino Doodle",
+      "tagline": "A happy little dinosaur in pen, splashed with paint.",
+      "group": "Illustrated",
+      "pack": true,
+      "added": "2026-11-27"
+    },
+    {
+      "id": "desertglow",
+      "title": "Desert Glow",
+      "tagline": "Saguaros and cholla glowing at sundown under a spire of rock.",
+      "group": "Mood",
+      "dark": true,
+      "pack": true,
+      "added": "2026-11-27"
+    },
+    {
+      "id": "cherrybomb",
+      "title": "Cherry Bomb",
+      "tagline": "Two red cherries among scrawled slogans. Make your own rules.",
+      "group": "Ink & print",
+      "pack": true,
+      "added": "2026-11-27"
+    },
+    {
+      "id": "nottoday",
+      "title": "Not Today",
+      "tagline": "A black cat, a cup of coffee and two words. Not today.",
+      "group": "Mood",
+      "pack": true,
+      "added": "2026-11-27"
+    },
+    {
+      "id": "letitout",
+      "title": "Let It Out",
+      "tagline": "Tie flying, a man in a suit shouts it all at a crayon sunset.",
+      "group": "Mood",
+      "pack": true,
+      "added": "2026-11-28"
+    },
+    {
+      "id": "fireflytrail",
+      "title": "Firefly Trail",
+      "tagline": "A little frog with a camera on a forest path, fireflies all around.",
+      "group": "Illustrated",
+      "pack": true,
+      "added": "2026-11-29"
+    },
+    {
+      "id": "offthemap",
+      "title": "Off the Map",
+      "tagline": "A lone diner and a water tower on a white salt flat, tire tracks running off the map.",
+      "group": "Mood",
+      "pack": true,
+      "added": "2026-11-29"
+    },
+    {
+      "id": "oops",
+      "title": "Oops",
+      "tagline": "A hamster, a coffee, a tumble. Some days start like that.",
+      "group": "Mood",
+      "dark": true,
+      "pack": true,
+      "added": "2026-11-30"
+    },
+    {
+      "id": "snowbuddies",
+      "title": "Snow Buddies",
+      "tagline": "A bear cub and two penguins trim a little tree by a frozen lake.",
+      "group": "Holidays",
+      "pack": true,
+      "holiday": {"day": "12-25", "lead": 30, "tail": 1},
+      "added": "2026-11-30"
+    },
+    {
+      "id": "latenight",
+      "title": "Late Night",
+      "tagline": "A sleepy cat, a desk lamp and the moon. Just one more email.",
+      "group": "Mood",
+      "pack": true,
+      "added": "2026-11-30"
+    },
+    {
+      "id": "bunnyhop",
+      "title": "Bunny Hop",
+      "tagline": "A bunny mid-hop with a carrot, in quick black ink on rice paper.",
+      "group": "Ink & print",
+      "pack": true,
+      "added": "2026-11-30"
+    },
+    {
+      "id": "bullish",
+      "title": "Bullish",
+      "tagline": "A shaggy little bull at full charge, a bird hanging on to his horn.",
+      "group": "Ink & print",
+      "pack": true,
+      "added": "2026-11-30"
+    },
+    {
+      "id": "saycheese",
+      "title": "Say Cheese",
+      "tagline": "A horse leans over the fence for a selfie. Big grin, straw and all.",
+      "group": "Illustrated",
+      "pack": true,
+      "added": "2026-11-30"
+    },
+    {
+      "id": "curiouscat",
+      "title": "Curious Cat",
+      "tagline": "A black kitten on a mustard-yellow ground, eyes on a butterfly.",
+      "group": "Illustrated",
+      "pack": true,
+      "added": "2026-11-30"
+    },
+    {
+      "id": "roar",
+      "title": "Roar",
+      "tagline": "A tiger mid-roar, fangs bared, in burnt orange and black ink.",
+      "group": "Illustrated",
+      "dark": true,
+      "pack": true,
+      "added": "2026-11-30"
+    },
+    {
+      "id": "blep",
+      "title": "Blep",
+      "tagline": "A very fluffy cat, eyes sideways, the tip of its tongue out.",
+      "group": "Illustrated",
+      "pack": true,
+      "added": "2026-11-30"
+    },
+    {
+      "id": "grumpypanda",
+      "title": "Grumpy Panda",
+      "tagline": "A fluffy panda, arms crossed, giving you the side-eye.",
+      "group": "Illustrated",
+      "pack": true,
+      "added": "2026-11-30"
+    },
+    {
+      "id": "papervillage",
+      "title": "Paper Village",
+      "tagline": "A folk-painted paper town at dusk, a toy train and paper boats.",
+      "group": "Illustrated",
+      "pack": true,
+      "added": "2026-11-30"
+    },
+    {
+      "id": "citypopnight",
+      "title": "City Pop",
+      "tagline": "A summer night over the bay: neon bridge, pink sky, light trails.",
+      "group": "Retro",
+      "dark": true,
+      "pack": true,
+      "added": "2026-11-30"
+    },
+    {
+      "id": "dustrust",
+      "title": "Dust & Rust",
+      "tagline": "Rusted rails, smoke and a frontier map, inked like an old comic.",
+      "group": "Retro",
+      "pack": true,
+      "added": "2026-11-30"
+    },
+    {
+      "id": "inventor",
+      "title": "Inventor's Notes",
+      "tagline": "Pencil sketches of old machines on a page of an inventor's notebook.",
+      "group": "Ink & print",
+      "pack": true,
+      "added": "2026-11-30"
+    },
+    {
+      "id": "controlroom",
+      "title": "Control Room",
+      "tagline": "A retro machine's control panel: dials, lamps and gauges in coral.",
+      "group": "Retro",
+      "dark": true,
+      "pack": true,
+      "added": "2026-11-30"
+    },
+    {
+      "id": "eureka",
+      "title": "Eureka",
+      "tagline": "Science doodled in chalk on a blackboard: atoms, rockets, DNA.",
+      "group": "Ink & print",
+      "dark": true,
+      "pack": true,
+      "added": "2026-12-01"
+    },
+    {
+      "id": "aurora",
+      "title": "Aurora",
+      "moving": "Stars twinkle over the aurora.",
+      "tagline": "Night-sky navy with aurora green. Icons like small jewels.",
+      "group": "Mood",
+      "dark": true,
+      "pack": true,
+      "added": "2026-11-19"
+    },
+    {
+      "id": "latte",
+      "title": "Latte",
+      "tagline": "Cream paper, coffee brown, a thin serif. For slow mornings.",
+      "group": "Mood",
+      "pack": true,
+      "added": "2026-11-19"
+    },
+    {
+      "id": "sakura",
+      "title": "Sakura",
+      "moving": "Cherry petals fall.",
+      "tagline": "Pink and white, with petals drifting down the wallpaper.",
+      "group": "Mood",
+      "pack": true,
+      "added": "2026-11-19"
+    },
+    {
+      "id": "cottage",
+      "title": "Cottage",
+      "tagline": "Wildflowers and gingham on linen.",
+      "group": "Mood",
+      "pack": true,
+      "added": "2026-11-20"
+    },
+    {
+      "id": "academia",
+      "title": "Academia",
+      "tagline": "Leather, forest green and gilt, read by lamplight.",
+      "group": "Mood",
+      "dark": true,
+      "pack": true,
+      "added": "2026-11-20"
+    },
+    {
+      "id": "tropical",
+      "title": "Tropical",
+      "tagline": "Palm leaves and hibiscus over a warm sea.",
+      "group": "Mood",
+      "pack": true,
+      "added": "2026-11-20"
+    },
+    {
+      "id": "tarot",
+      "title": "Tarot",
+      "moving": "Stars twinkle.",
+      "tagline": "Plum and gold line art: moon phases, stars, a sun.",
+      "group": "Mood",
+      "dark": true,
+      "pack": true,
+      "added": "2026-11-20"
+    },
+    {
+      "id": "allgood",
+      "title": "All Good",
+      "tagline": "Eyes half shut, hand saying OK, a lucky cat with a coin. All good.",
+      "group": "Mood",
+      "pack": true,
+      "added": "2026-11-27"
+    },
+    {
+      "id": "bauhaus",
+      "title": "Bauhaus",
+      "tagline": "Red, yellow, blue and black. Flat shapes and thin rules.",
+      "group": "Ink & print",
+      "pack": true,
+      "added": "2026-11-19"
+    },
+    {
+      "id": "sketch",
+      "title": "Sketch",
+      "tagline": "Drawn by hand on paper, in a handwriting font.",
+      "group": "Ink & print",
+      "added": "2026-11-19"
+    },
+    {
+      "id": "inkwash",
+      "title": "Ink wash",
+      "tagline": "Rice paper, a brush line, one touch of vermilion.",
+      "group": "Ink & print",
+      "added": "2026-11-19"
+    },
+    {
+      "id": "davinci",
+      "title": "Da Vinci",
+      "tagline": "A master's notebook — parchment, sanguine and sepia, drawn by hand.",
+      "group": "Ink & print",
+      "added": "2026-11-23"
+    },
+    {
+      "id": "badhairday",
+      "title": "Bad Hair Day",
+      "tagline": "Scribbled hair, an orange shirt and a frown. We've all been there.",
+      "group": "Ink & print",
+      "pack": true,
+      "added": "2026-11-27"
+    },
+    {
+      "id": "neon",
+      "title": "Neon",
+      "tagline": "Near-black, drawn in outlines that glow.",
+      "group": "Retro",
+      "dark": true,
+      "added": "2026-11-19"
+    },
+    {
+      "id": "brutal",
+      "title": "Brutal",
+      "tagline": "Thick black outlines, hard shadows, loud flat colour.",
+      "group": "Retro",
+      "added": "2026-11-19"
+    },
+    {
+      "id": "terminal",
+      "title": "Terminal",
+      "tagline": "Green monospace on black, in one-pixel frames.",
+      "group": "Retro",
+      "dark": true,
+      "added": "2026-11-19"
+    },
+    {
+      "id": "eink",
+      "title": "E-ink",
+      "tagline": "Warm paper, ink and three greys. Square, flat, no colour.",
+      "group": "Retro",
+      "added": "2026-11-19"
+    },
+    {
+      "id": "midcentury",
+      "title": "Mid-century",
+      "tagline": "Atomic-age starbursts in teal, orange and mustard.",
+      "group": "Retro",
+      "pack": true,
+      "added": "2026-11-20"
+    },
+    {
+      "id": "blueprint",
+      "title": "Blueprint",
+      "tagline": "White lines on drafting blue, dimension marks and all.",
+      "group": "Retro",
+      "dark": true,
+      "pack": true,
+      "added": "2026-11-20"
+    },
+    {
+      "id": "darkdeco",
+      "title": "Dark Deco",
+      "moving": "Clouds pass the moon, searchlights sweep, an airship drifts.",
+      "tagline": "A night city on black paper: indigo sky, pointed towers, amber light.",
+      "group": "Retro",
+      "dark": true,
+      "pack": true,
+      "added": "2026-11-26"
+    },
+    {
+      "id": "openroad",
+      "title": "Open Road",
+      "tagline": "Gray beard, shades and a scrambler. Wherever the road goes.",
+      "group": "Retro",
+      "pack": true,
+      "added": "2026-11-27"
+    },
+    {
+      "id": "mixtape",
+      "title": "Mixtape",
+      "tagline": "Rain, a record shop window and a cassette player. Press play.",
+      "group": "Retro",
+      "dark": true,
+      "pack": true,
+      "added": "2026-11-27"
+    },
+    {
+      "id": "hud",
+      "title": "HUD",
+      "tagline": "A cockpit display: thin cyan frames, tick marks, a radar.",
+      "group": "Sci-fi & games",
+      "dark": true,
+      "pack": true,
+      "added": "2026-11-20"
+    },
+    {
+      "id": "mecha",
+      "title": "Mecha",
+      "moving": "The reactor's turbine turns and its core glows.",
+      "tagline": "Armored steel plates, rivets and a glowing reactor core.",
+      "group": "Sci-fi & games",
+      "dark": true,
+      "pack": true,
+      "added": "2026-11-30"
+    },
+    {
+      "id": "rpg",
+      "title": "RPG",
+      "moving": "Stars twinkle.",
+      "tagline": "A blue menu window with a white frame, under a pixel sky.",
+      "group": "Sci-fi & games",
+      "dark": true,
+      "pack": true,
+      "added": "2026-11-20"
+    },
+    {
+      "id": "clay",
+      "title": "Clay",
+      "tagline": "Soft moulded shapes with no outlines, like modelling clay.",
+      "group": "Material",
+      "added": "2026-11-19"
+    },
+    {
+      "id": "papercut",
+      "title": "Paper cut",
+      "tagline": "Layers of coloured paper, a soft shadow between each.",
+      "group": "Material",
+      "added": "2026-11-19"
+    },
+    {
+      "id": "oneui",
+      "title": "Matte",
+      "tagline": "Flat panels and squircle icons. Nothing shines.",
+      "group": "Clean",
+      "added": "2026-11-19"
+    },
+    {
+      "id": "glass",
+      "title": "Glass",
+      "tagline": "Frosted glass panels, and an App Library on the last page.",
+      "group": "Clean",
+      "added": "2026-11-19"
+    },
+    {
+      "id": "pixel",
+      "title": "Tint",
+      "tagline": "Soft tonal surfaces and round icons.",
+      "group": "Clean",
+      "added": "2026-11-19"
+    },
+    {
+      "id": "porch",
+      "title": "Porch",
+      "tagline": "The one we made for ourselves. Paper, ink, the view from the porch.",
+      "group": "Clean",
+      "added": "2026-11-22"
+    },
+    {
+      "id": "midnight",
+      "title": "Midnight",
+      "tagline": "True black for OLED screens, with one grey-blue accent.",
+      "group": "Clean",
+      "dark": true,
+      "pack": true,
+      "added": "2026-11-19"
+    }
+  ]
+}

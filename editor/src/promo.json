@@ -1,0 +1,12 @@
+{
+  "_doc": "What the store sells and how promo (docs/xcore/theme-store-config-recommendation.md). Edit, then run tools/xcore_store/build_store.py (or local_cdn.py publish).",
+  "hero": [],
+  "badges": {
+    "newDays": 21,
+    "since": "2026-11-21",
+    "manual": {
+      "lunar": "Seasonal",
+      "christmas": "Seasonal"
+    }
+  }
+}
