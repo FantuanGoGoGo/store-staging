@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "revision": 83,
+  "revision": 84,
   "revoked": [
     "showa",
     "citypop",
@@ -8383,51 +8383,6 @@
       ]
     },
     {
-      "id": "eureka",
-      "title": "Eureka",
-      "tagline": "Science doodled in chalk on a blackboard: atoms, rockets, DNA.",
-      "group": "Ink & print",
-      "dark": true,
-      "added": "2026-12-01",
-      "look": {
-        "accent": "#F4DC7A",
-        "wall": [
-          "#1E2220",
-          "#2B302D",
-          "#F4DC7A",
-          "#9CCBEF"
-        ],
-        "wallDark": [
-          "#1E2220",
-          "#2B302D",
-          "#F4DC7A",
-          "#9CCBEF"
-        ],
-        "font": "Patrick Hand",
-        "titleFont": "Fredericka the Great"
-      },
-      "pack": {
-        "path": "packs/eureka-1.zip",
-        "sha256": "66c73229928537132adb03ef54f76b75a70c95e9ed2d6404eeb16d54ff2bf7af",
-        "size": 257189,
-        "version": 1,
-        "minEngine": 36
-      },
-      "previews": [
-        "previews/eureka-home-cc6cb874.webp",
-        "previews/eureka-apps-20b981ac.webp",
-        "previews/eureka-settings-aa5f6339.webp"
-      ],
-      "price": "$1.99",
-      "tags": [
-        "science",
-        "space",
-        "handdrawn",
-        "dark",
-        "art"
-      ]
-    },
-    {
       "id": "bunnyhop",
       "title": "Bunny Hop",
       "tagline": "A bunny mid-hop with a carrot, in quick black ink on rice paper.",
@@ -8569,6 +8524,51 @@
         "minimal",
         "art",
         "vehicles"
+      ]
+    },
+    {
+      "id": "eureka",
+      "title": "Eureka",
+      "tagline": "Science doodled in chalk on a blackboard: atoms, rockets, DNA.",
+      "group": "Ink & print",
+      "dark": true,
+      "added": "2026-12-01",
+      "look": {
+        "accent": "#F4DC7A",
+        "wall": [
+          "#1E2220",
+          "#2B302D",
+          "#F4DC7A",
+          "#9CCBEF"
+        ],
+        "wallDark": [
+          "#1E2220",
+          "#2B302D",
+          "#F4DC7A",
+          "#9CCBEF"
+        ],
+        "font": "Patrick Hand",
+        "titleFont": "Fredericka the Great"
+      },
+      "pack": {
+        "path": "packs/eureka-1.zip",
+        "sha256": "66c73229928537132adb03ef54f76b75a70c95e9ed2d6404eeb16d54ff2bf7af",
+        "size": 257189,
+        "version": 1,
+        "minEngine": 36
+      },
+      "previews": [
+        "previews/eureka-home-cc6cb874.webp",
+        "previews/eureka-apps-20b981ac.webp",
+        "previews/eureka-settings-aa5f6339.webp"
+      ],
+      "price": "$1.99",
+      "tags": [
+        "science",
+        "space",
+        "handdrawn",
+        "dark",
+        "art"
       ]
     },
     {
