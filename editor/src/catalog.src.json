@@ -1431,6 +1431,16 @@
       "added": "2026-11-27"
     },
     {
+      "id": "outrun",
+      "title": "Outrun",
+      "moving": "Stars twinkle.",
+      "tagline": "A sunset over a neon grid, straight out of 1986.",
+      "group": "Retro",
+      "dark": true,
+      "pack": true,
+      "added": "2026-11-20"
+    },
+    {
       "id": "hud",
       "title": "HUD",
       "tagline": "A cockpit display: thin cyan frames, tick marks, a radar.",

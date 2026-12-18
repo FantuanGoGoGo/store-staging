@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "revision": 84,
+  "revision": 85,
   "revoked": [
     "showa",
     "citypop",
@@ -7852,6 +7852,54 @@
         "dark",
         "orange",
         "minimal"
+      ]
+    },
+    {
+      "id": "outrun",
+      "title": "Outrun",
+      "moving": "Stars twinkle.",
+      "tagline": "A sunset over a neon grid, straight out of 1986.",
+      "group": "Retro",
+      "dark": true,
+      "added": "2026-11-20",
+      "look": {
+        "accent": "#FF6AD5",
+        "wall": [
+          "#2A0F5C",
+          "#8A2BB8",
+          "#FF6B8F",
+          "#150530"
+        ],
+        "wallDark": [
+          "#2A0F5C",
+          "#8A2BB8",
+          "#FF6B8F",
+          "#150530"
+        ],
+        "font": "Exo 2"
+      },
+      "pack": {
+        "path": "packs/outrun-3.zip",
+        "sha256": "01e5effc636a5af92171d6eafe9ed682bf070bcb81644c203fc8084389d051b9",
+        "size": 91833,
+        "version": 3,
+        "minEngine": 1
+      },
+      "previews": [
+        "previews/outrun-home-910cc9a1.webp",
+        "previews/outrun-apps-9637af2a.webp",
+        "previews/outrun-settings-0412b21e.webp"
+      ],
+      "price": "$1.99",
+      "tags": [
+        "sunset",
+        "purple",
+        "pink",
+        "retro",
+        "dark",
+        "live",
+        "sky",
+        "nature"
       ]
     },
     {
