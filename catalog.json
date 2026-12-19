@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "revision": 87,
+  "revision": 88,
   "revoked": [
     "showa",
     "citypop",
@@ -1769,10 +1769,10 @@
         "font": "Cabin"
       },
       "pack": {
-        "path": "packs/alabama-2.zip",
-        "sha256": "8badbf8289a87717811ccbf76bddba33a2e30e2e6c54913050f81d5d84248c72",
+        "path": "packs/alabama-3.zip",
+        "sha256": "146bbd27c5e3703458154e0bd3946a3cc056a392e3b3d44c62c2e2d47b59c5f4",
         "size": 61041,
-        "version": 2,
+        "version": 3,
         "minEngine": 1
       },
       "previews": [
@@ -1910,10 +1910,10 @@
         "font": "Montserrat"
       },
       "pack": {
-        "path": "packs/arkansas-1.zip",
-        "sha256": "12bfa19eaf2ccc41c686785af7f669d930da3c1c2e657f0dd5dcea47a4b09f7a",
+        "path": "packs/arkansas-2.zip",
+        "sha256": "211568e125c6e95b0ccb0da66b06af0750e02860bb4466096c857903555b1c7d",
         "size": 54303,
-        "version": 1,
+        "version": 2,
         "minEngine": 1
       },
       "previews": [
@@ -1955,10 +1955,10 @@
         "font": "Overpass"
       },
       "pack": {
-        "path": "packs/california-1.zip",
-        "sha256": "e975039d1e1f87f0b0972b4288f5332a16ae19a681e53ee9875009581204e0c7",
+        "path": "packs/california-2.zip",
+        "sha256": "d3922599f2b3d1ff83bb3568336db1d0912589a1df999b9f48d2adc229a7411a",
         "size": 53380,
-        "version": 1,
+        "version": 2,
         "minEngine": 1
       },
       "previews": [
@@ -2001,10 +2001,10 @@
         "font": "Montserrat"
       },
       "pack": {
-        "path": "packs/colorado-2.zip",
-        "sha256": "37e57b1abfe9d0326994b42f04fd7d4274b142795149ca3184999ae1d7c1954d",
+        "path": "packs/colorado-3.zip",
+        "sha256": "4e3e50688a3bb26603f62cc0dbfeb191d9b40ca98fcc7732103250a0867f88b1",
         "size": 97682,
-        "version": 2,
+        "version": 3,
         "minEngine": 1
       },
       "previews": [
@@ -2047,10 +2047,10 @@
         "font": "Libre Baskerville"
       },
       "pack": {
-        "path": "packs/connecticut-1.zip",
-        "sha256": "15709cfcdc41ab9055306881dc3eced60f68bedbe6e78254b7308322e13ccab1",
+        "path": "packs/connecticut-2.zip",
+        "sha256": "66e0bc57f086f9b7b25ba87072e1815d44a3b1e7d37599339340b312fe8a4888",
         "size": 59897,
-        "version": 1,
+        "version": 2,
         "minEngine": 1
       },
       "previews": [
@@ -2093,10 +2093,10 @@
         "font": "Work Sans"
       },
       "pack": {
-        "path": "packs/delaware-1.zip",
-        "sha256": "8f985af030aec123da80180e8403c51a2e3e7606ec6aa348794943d6f4c22acf",
+        "path": "packs/delaware-2.zip",
+        "sha256": "ceebd1f0b2e605d0c98b773b6003bb82b88ee00794cf187dcfe363d1af52acbf",
         "size": 32327,
-        "version": 1,
+        "version": 2,
         "minEngine": 1
       },
       "previews": [
@@ -2141,10 +2141,10 @@
         "font": "Signika"
       },
       "pack": {
-        "path": "packs/florida-1.zip",
-        "sha256": "2b15ce4c5424b13c184b0095f9a0e189aba6bd3fae2ad353ac454dee64f30209",
+        "path": "packs/florida-2.zip",
+        "sha256": "2cd93b80560204ceb63f92a6657cc08a5f6a990e5a0dc9bdd841c9957dbb6520",
         "size": 69545,
-        "version": 1,
+        "version": 2,
         "minEngine": 1
       },
       "previews": [
@@ -2189,10 +2189,10 @@
         "font": "Cabin"
       },
       "pack": {
-        "path": "packs/georgia-1.zip",
-        "sha256": "49ca0ced0fc2059a2570fc7d49359acd71e233530a691097c64722b6c852baf9",
+        "path": "packs/georgia-2.zip",
+        "sha256": "a78ac3715d81659396cc3423b9e43f1151ea6e42cc39331b8e9dc1104370e678",
         "size": 46493,
-        "version": 1,
+        "version": 2,
         "minEngine": 1
       },
       "previews": [
@@ -2283,10 +2283,10 @@
         "font": "Work Sans"
       },
       "pack": {
-        "path": "packs/idaho-1.zip",
-        "sha256": "3116ea85940cc6ca8b7fce857676a495d6c23267ee0d8631d115a4dc28a44e9e",
+        "path": "packs/idaho-2.zip",
+        "sha256": "0980148be741282f8ce444be2089ff00208c0916f6cba58f87d8922b8530fb5f",
         "size": 87115,
-        "version": 1,
+        "version": 2,
         "minEngine": 1
       },
       "previews": [
@@ -2375,10 +2375,10 @@
         "font": "Cabin"
       },
       "pack": {
-        "path": "packs/indiana-1.zip",
-        "sha256": "c7e6ff91164ea8a354d0dcc729072529ba80bb92904200366619f4d986402ed4",
+        "path": "packs/indiana-2.zip",
+        "sha256": "5480cf4f65265473343eb19101595e47a3e8f23bc8de08bd9157e0ce8e59177f",
         "size": 47743,
-        "version": 1,
+        "version": 2,
         "minEngine": 1
       },
       "previews": [
@@ -2422,10 +2422,10 @@
         "font": "Libre Baskerville"
       },
       "pack": {
-        "path": "packs/iowa-2.zip",
-        "sha256": "5189411f426acd7b2a3383ff06bcd58f0010db5f2cc9dedbcc7c787491b7172e",
+        "path": "packs/iowa-3.zip",
+        "sha256": "7c1aa623c934dc2861cecfeb5e7b307cf34f46166f0b1ac32351e40823ecc91f",
         "size": 68677,
-        "version": 2,
+        "version": 3,
         "minEngine": 1
       },
       "previews": [
@@ -2466,10 +2466,10 @@
         "font": "Overpass"
       },
       "pack": {
-        "path": "packs/kansas-2.zip",
-        "sha256": "81a95e8492b830b730b19e824a9bf6155d0f3f61cf9c4678cffc52cbcf82a801",
+        "path": "packs/kansas-3.zip",
+        "sha256": "2aeca19e79ef8307ca6a4cb6f00dc198101c1e8a04bd128500a120a19f2e6c91",
         "size": 86470,
-        "version": 2,
+        "version": 3,
         "minEngine": 1
       },
       "previews": [
@@ -2512,10 +2512,10 @@
         "font": "Rokkitt"
       },
       "pack": {
-        "path": "packs/kentucky-2.zip",
-        "sha256": "9b96a477feacf93a9558127f141e0abf85a5a39f9508c4de17b2d2c500da15f9",
+        "path": "packs/kentucky-3.zip",
+        "sha256": "1f2cb6f3963aef3d6fdfd4f45b814a71bd0bc3dd29f5dd71612599ee7ee8dd14",
         "size": 43196,
-        "version": 2,
+        "version": 3,
         "minEngine": 1
       },
       "previews": [
@@ -2558,10 +2558,10 @@
         "font": "Libre Baskerville"
       },
       "pack": {
-        "path": "packs/louisiana-1.zip",
-        "sha256": "3d600155f213121b76383f7caa05f55451957878c18d4ad1b2ddaa8a6c74c267",
+        "path": "packs/louisiana-2.zip",
+        "sha256": "b86339b52539c9036ad9096ed57ada2fb0590f05bc126e483ad54814835b8341",
         "size": 49815,
-        "version": 1,
+        "version": 2,
         "minEngine": 1
       },
       "previews": [
@@ -2605,10 +2605,10 @@
         "font": "Libre Franklin"
       },
       "pack": {
-        "path": "packs/maine-1.zip",
-        "sha256": "4aaa4f18aa47962b9e2243c47f33599048c794addda33a5eeefe1568c671e917",
+        "path": "packs/maine-2.zip",
+        "sha256": "cf86b3776625b864ff906153f28b1686e262e91262ee3aaa35cf9c1e06a04724",
         "size": 38370,
-        "version": 1,
+        "version": 2,
         "minEngine": 1
       },
       "previews": [
@@ -2650,10 +2650,10 @@
         "font": "Libre Franklin"
       },
       "pack": {
-        "path": "packs/maryland-1.zip",
-        "sha256": "fd0eac703a444130d6deadbeca6e1a1db49922e1757d5b30c38e77fbeb11798a",
+        "path": "packs/maryland-2.zip",
+        "sha256": "ea08f45031da1f1833fd07182547d407927794555d8a1ab34abedfef5fbe1499",
         "size": 42210,
-        "version": 1,
+        "version": 2,
         "minEngine": 1
       },
       "previews": [
@@ -2697,10 +2697,10 @@
         "font": "Libre Franklin"
       },
       "pack": {
-        "path": "packs/massachusetts-2.zip",
-        "sha256": "761e274e66acd5912adda14c1c86778041592946eca3c9671d3f44f67117bb22",
+        "path": "packs/massachusetts-3.zip",
+        "sha256": "db5c0405635cf5f63eb1510db11aa71f0b2ab266677d3c6b64b14569f540e183",
         "size": 47825,
-        "version": 2,
+        "version": 3,
         "minEngine": 1
       },
       "previews": [
@@ -2746,10 +2746,10 @@
         "font": "Libre Franklin"
       },
       "pack": {
-        "path": "packs/michigan-1.zip",
-        "sha256": "3a791186f9cb727f515fc12adc02c6f18a928446e2bdb3c38ece4e3bd27edc86",
+        "path": "packs/michigan-2.zip",
+        "sha256": "89c00ba9852848862f87be4e54b2d83559941091d525b88e21fd9845ac2850c8",
         "size": 43358,
-        "version": 1,
+        "version": 2,
         "minEngine": 1
       },
       "previews": [
@@ -2843,10 +2843,10 @@
         "font": "Libre Baskerville"
       },
       "pack": {
-        "path": "packs/mississippi-1.zip",
-        "sha256": "50c62b62e78d589314dfaa6dfba70d394fb6d85b164045cd9596d85d95007156",
+        "path": "packs/mississippi-2.zip",
+        "sha256": "0133a792deda332061cdf7091cbb38e1b3b376808ca71b652b6f2756e9d35a21",
         "size": 56814,
-        "version": 1,
+        "version": 2,
         "minEngine": 1
       },
       "previews": [
@@ -2893,10 +2893,10 @@
         "font": "Libre Franklin"
       },
       "pack": {
-        "path": "packs/missouri-2.zip",
-        "sha256": "8c9d1262f30dd9cda3e1411ac6387893ecca1edcf9e00474b23a0e9fe8df40d7",
+        "path": "packs/missouri-3.zip",
+        "sha256": "6b575609341b7bb15560c6909d6c4890845955ee81d9b70a033b19576591131d",
         "size": 35823,
-        "version": 2,
+        "version": 3,
         "minEngine": 1
       },
       "previews": [
@@ -2937,10 +2937,10 @@
         "font": "Montserrat"
       },
       "pack": {
-        "path": "packs/montana-2.zip",
-        "sha256": "31388cfe5e73395c4898920d1ac29828ae30a4d9bf2ca3c3c0364885648bbe90",
+        "path": "packs/montana-3.zip",
+        "sha256": "0393951d412ff87b51b39dc3efdfad2aba41bb901dbd1b36aced7fedc513a247",
         "size": 47812,
-        "version": 2,
+        "version": 3,
         "minEngine": 1
       },
       "previews": [
@@ -2983,10 +2983,10 @@
         "font": "Rokkitt"
       },
       "pack": {
-        "path": "packs/nebraska-1.zip",
-        "sha256": "b97a48993c39d4151b258c8844844b8c5c08655de675d9f879724525a46605ba",
+        "path": "packs/nebraska-2.zip",
+        "sha256": "01791d3c867c73380bd053933a3577898421ebd3e639ed6ff20aa34ceef2bbf2",
         "size": 40041,
-        "version": 1,
+        "version": 2,
         "minEngine": 1
       },
       "previews": [
@@ -3030,10 +3030,10 @@
         "font": "Overpass"
       },
       "pack": {
-        "path": "packs/nevada-2.zip",
-        "sha256": "ecfad8ce8c514bcc16912b64751e6e6225133d1a05d90fc6289b56356e9b5a33",
+        "path": "packs/nevada-3.zip",
+        "sha256": "3a11214a24aa7377a2344cfa7b5dc0e730662076b023c2716ce214e97d4479c9",
         "size": 47030,
-        "version": 2,
+        "version": 3,
         "minEngine": 1
       },
       "previews": [
@@ -3077,10 +3077,10 @@
         "font": "Cabin"
       },
       "pack": {
-        "path": "packs/new_hampshire-2.zip",
-        "sha256": "d0d42503f8ca2b0a05cae158541614a7a5eda850146c2bec20ec7cc539987254",
+        "path": "packs/new_hampshire-3.zip",
+        "sha256": "eaa4d8b611171326dfacf8d9ee87dba24057df583bbe6d3dda8acb12b4936e6d",
         "size": 69986,
-        "version": 2,
+        "version": 3,
         "minEngine": 1
       },
       "previews": [
@@ -3125,10 +3125,10 @@
         "font": "Signika"
       },
       "pack": {
-        "path": "packs/new_jersey-1.zip",
-        "sha256": "237fdaacf087c133b2643bb5fd326e97b1859340b4c191a0874cafdddd3a5895",
+        "path": "packs/new_jersey-2.zip",
+        "sha256": "66ad1357fa195c0da9b939e5922269e4864480909065d4d268540917ce8a0ff2",
         "size": 73347,
-        "version": 1,
+        "version": 2,
         "minEngine": 1
       },
       "previews": [
@@ -3171,10 +3171,10 @@
         "font": "Rokkitt"
       },
       "pack": {
-        "path": "packs/new_mexico-1.zip",
-        "sha256": "3dfef6255b6b1a92eed43d05db938cd3a087ac65b8ecb4b5fe64e1a592f7731a",
+        "path": "packs/new_mexico-2.zip",
+        "sha256": "9cfd36a63098cdc89cee50991acb29edacf47d18b48a763cde85ae139b06cfe0",
         "size": 43482,
-        "version": 1,
+        "version": 2,
         "minEngine": 1
       },
       "previews": [
@@ -3218,10 +3218,10 @@
         "font": "Libre Franklin"
       },
       "pack": {
-        "path": "packs/new_york-2.zip",
-        "sha256": "4a9e886aea2edac3af4c55476ee073826548c71c9f65e6a686281058075f53a0",
+        "path": "packs/new_york-3.zip",
+        "sha256": "24c80eab27ba06954052ecd92512c97f8a318b195cab816599ed3616061a645e",
         "size": 57611,
-        "version": 2,
+        "version": 3,
         "minEngine": 1
       },
       "previews": [
@@ -3262,10 +3262,10 @@
         "font": "Work Sans"
       },
       "pack": {
-        "path": "packs/north_carolina-1.zip",
-        "sha256": "5433dde588868d7665a63aaf56b8e95336c5db11551ab6a3dc2fed8290053698",
+        "path": "packs/north_carolina-2.zip",
+        "sha256": "d7901a7a3bf1ab941eed939098062938f8150f7e592a71e3d52e6a9aaf97a53a",
         "size": 56449,
-        "version": 1,
+        "version": 2,
         "minEngine": 1
       },
       "previews": [
@@ -3308,10 +3308,10 @@
         "font": "Rokkitt"
       },
       "pack": {
-        "path": "packs/north_dakota-2.zip",
-        "sha256": "3e6524e45c0843fdd99f5cdce15c06151795eb3c34679d0adcf316ebc92ab416",
+        "path": "packs/north_dakota-3.zip",
+        "sha256": "55728c77fc8c3de95cf2bf4b06663d16e090647a3ae17aadb9b0b03942de865e",
         "size": 39439,
-        "version": 2,
+        "version": 3,
         "minEngine": 1
       },
       "previews": [
@@ -3354,10 +3354,10 @@
         "font": "Libre Franklin"
       },
       "pack": {
-        "path": "packs/ohio-1.zip",
-        "sha256": "7ae767430321647e23de42c7e60400bc83fc6d7873a282124be5a44ff549b794",
+        "path": "packs/ohio-2.zip",
+        "sha256": "0c5d684aaffcf835ae6a6a814095009a9b10338fed36ba9c598f47058d6a76a3",
         "size": 71217,
-        "version": 1,
+        "version": 2,
         "minEngine": 1
       },
       "previews": [
@@ -3448,10 +3448,10 @@
         "font": "Montserrat"
       },
       "pack": {
-        "path": "packs/oregon-1.zip",
-        "sha256": "4ae3554aeaea45e37689f255e2481e456f1db7176089b5840b3bdc8fd9546e34",
+        "path": "packs/oregon-2.zip",
+        "sha256": "ce6905e43bf20458b84d1ca0358b8a263a60d7ea96cf6f5d7281e37f34852447",
         "size": 57291,
-        "version": 1,
+        "version": 2,
         "minEngine": 1
       },
       "previews": [
@@ -3496,10 +3496,10 @@
         "font": "Libre Baskerville"
       },
       "pack": {
-        "path": "packs/pennsylvania-2.zip",
-        "sha256": "d5a0cd53fe4c748ff4c983974371d0e0c67d4e43b6dd79272e002261cab3195b",
+        "path": "packs/pennsylvania-3.zip",
+        "sha256": "02eb390f7ebae9d420d0cea79c44fcf2dc056ce93305585eceb8db6add48c5ce",
         "size": 39191,
-        "version": 2,
+        "version": 3,
         "minEngine": 1
       },
       "previews": [
@@ -3539,10 +3539,10 @@
         "font": "Work Sans"
       },
       "pack": {
-        "path": "packs/rhode_island-1.zip",
-        "sha256": "c95235db6b2443176e1046192463e3f117ef8d55f0c606d3c32b3da93243993e",
+        "path": "packs/rhode_island-2.zip",
+        "sha256": "2aef29651c69a807b0a63ddcd484edb3fbfa91917b9e6ca495b49cfed50d43bc",
         "size": 64727,
-        "version": 1,
+        "version": 2,
         "minEngine": 1
       },
       "previews": [
@@ -3635,10 +3635,10 @@
         "font": "Libre Baskerville"
       },
       "pack": {
-        "path": "packs/south_dakota-2.zip",
-        "sha256": "5f0a84e8ad84089ff1a868db63af11424c3ec81aeadeec2d37427a1a4680c04c",
+        "path": "packs/south_dakota-3.zip",
+        "sha256": "5725c6b510f4617993865a3913ae5423ffa3176a798d06ea21e45981fe43a715",
         "size": 44626,
-        "version": 2,
+        "version": 3,
         "minEngine": 1
       },
       "previews": [
@@ -3726,10 +3726,10 @@
         "font": "Rokkitt"
       },
       "pack": {
-        "path": "packs/texas-2.zip",
-        "sha256": "fd8acf947ce8431870f86e8a39e79b48fe96d00f07fa1075256bb9568be7b761",
+        "path": "packs/texas-3.zip",
+        "sha256": "5886ed39b3f030221b94596301d235bf93b6dd11292fbbbd836c4eb02e15b75f",
         "size": 64065,
-        "version": 2,
+        "version": 3,
         "minEngine": 1
       },
       "previews": [
@@ -3915,10 +3915,10 @@
         "font": "Work Sans"
       },
       "pack": {
-        "path": "packs/washington-1.zip",
-        "sha256": "86e0238fd1e5784183f60168a9586e1c0821d5e2dda095121b45eb2c8d5c674c",
+        "path": "packs/washington-2.zip",
+        "sha256": "bb87b9debe5de0c6cd8c33d090388fbbd5461752d52287309b4e2247ef611862",
         "size": 38443,
-        "version": 1,
+        "version": 2,
         "minEngine": 1
       },
       "previews": [
@@ -4013,10 +4013,10 @@
         "font": "Cabin"
       },
       "pack": {
-        "path": "packs/wisconsin-1.zip",
-        "sha256": "cb37bf754abd4ab27750fc3e384f1407e8219112be2b0357bbec6cb4764c1194",
+        "path": "packs/wisconsin-2.zip",
+        "sha256": "f7a6f2d227d829a059a12c4b889d5f6f44fb911796d1d29f42dc67af2cab9e84",
         "size": 38892,
-        "version": 1,
+        "version": 2,
         "minEngine": 1
       },
       "previews": [
@@ -4059,10 +4059,10 @@
         "font": "Montserrat"
       },
       "pack": {
-        "path": "packs/wyoming-1.zip",
-        "sha256": "08a359b23a6b26db233bdedcdd0ba943576e5d2fc211b0ae05e75bb69f49f4a1",
+        "path": "packs/wyoming-2.zip",
+        "sha256": "d670d4d777770978dddf1f0337e8dab62244e80efd021bc47d23a5003b346ded",
         "size": 170204,
-        "version": 1,
+        "version": 2,
         "minEngine": 1
       },
       "previews": [
@@ -4106,10 +4106,10 @@
         "font": "Jost"
       },
       "pack": {
-        "path": "packs/mesa-3.zip",
-        "sha256": "ae45ab8be49d8ce43e9ad9e9e3c7059d20c4be0ed32d83bd4d28b96441942ef5",
+        "path": "packs/mesa-4.zip",
+        "sha256": "06094269ef74ba0a55315fe971d4d94532121f1e7ee69a277c40b2f532d04d20",
         "size": 91702,
-        "version": 3,
+        "version": 4,
         "minEngine": 1
       },
       "previews": [
@@ -4200,10 +4200,10 @@
         "titleFont": "Grandstander"
       },
       "pack": {
-        "path": "packs/storybook-2.zip",
-        "sha256": "9d56080da1ede5e86359056a9dd5f8958283c1557f94bd0c4d3e9c4feb65b3d8",
+        "path": "packs/storybook-3.zip",
+        "sha256": "4d43a5cf81df3fd427ca4082371a492ced934c0246a2816991860b70fd2a1452",
         "size": 293074,
-        "version": 2,
+        "version": 3,
         "minEngine": 17
       },
       "previews": [
@@ -4250,10 +4250,10 @@
         "titleFont": "DM Serif Display"
       },
       "pack": {
-        "path": "packs/snowday-2.zip",
-        "sha256": "df13e29e27cd22e5a082459746f000a8c3b8a483ca033c444bde222c3c749d8d",
+        "path": "packs/snowday-3.zip",
+        "sha256": "8133465707bd1d6b2c5596b3edcab32321b40ff082483ace693f7f64a0288d83",
         "size": 286406,
-        "version": 2,
+        "version": 3,
         "minEngine": 17
       },
       "previews": [
@@ -4345,10 +4345,10 @@
         "titleFont": "Gochi Hand"
       },
       "pack": {
-        "path": "packs/sunshinekid-3.zip",
-        "sha256": "52494009cd54a40a2d2689a9b0383dd43e63edcddd330c79571b3f34c999ea05",
+        "path": "packs/sunshinekid-4.zip",
+        "sha256": "bcf5db761b0d43bef86eca2997ee5b22504c66d7aac2316eabdf8023656a719a",
         "size": 289853,
-        "version": 3,
+        "version": 4,
         "minEngine": 12
       },
       "previews": [
@@ -4440,10 +4440,10 @@
         "titleFont": "Alfa Slab One"
       },
       "pack": {
-        "path": "packs/firstflight-4.zip",
-        "sha256": "18e66a9197e8b8f45c9aea4961b4e69ec96c29a5dae136684aeccaa1671ea953",
+        "path": "packs/firstflight-5.zip",
+        "sha256": "c4cded0d19da9216195e2c00eb0065d30f1372a4ae01357f87ee1277d8da7e9f",
         "size": 131485,
-        "version": 4,
+        "version": 5,
         "minEngine": 12
       },
       "previews": [
@@ -4488,10 +4488,10 @@
         "titleFont": "Lilita One"
       },
       "pack": {
-        "path": "packs/scootercat-4.zip",
-        "sha256": "dc301f1506a51e7ad5a60008c6c1afb03982755fd7c66302b9e7c0aaae870af3",
+        "path": "packs/scootercat-5.zip",
+        "sha256": "e78df80869049bf14b31e45f868b4ca2951d35accf494535549a94d5506b657d",
         "size": 68926,
-        "version": 4,
+        "version": 5,
         "minEngine": 12
       },
       "previews": [
@@ -4720,10 +4720,10 @@
         "titleFont": "Mochiy Pop One"
       },
       "pack": {
-        "path": "packs/foresttea-2.zip",
-        "sha256": "82ad4ffd80f79a4d9556cf0c8470b7cfe4d8e2795dea4997160fc5860880413d",
+        "path": "packs/foresttea-3.zip",
+        "sha256": "9a821a9cc8838e1524234f722aefb7a66a6dcfdc4ef74895d2bb8e74659a65d6",
         "size": 287549,
-        "version": 2,
+        "version": 3,
         "minEngine": 10
       },
       "previews": [
@@ -4916,10 +4916,10 @@
         "titleFont": "Chango"
       },
       "pack": {
-        "path": "packs/rubberhose-5.zip",
-        "sha256": "b9df1fa4f7fcf60f54eaea75ee73b8f2abccbcf60d46988144bc30335487317a",
+        "path": "packs/rubberhose-6.zip",
+        "sha256": "8985d2afd907e3202f7fd6a8408fb9bd4c826a4e610dd589ce74d00ad0ddd603",
         "size": 177822,
-        "version": 5,
+        "version": 6,
         "minEngine": 2
       },
       "previews": [
@@ -5097,10 +5097,10 @@
         "titleFont": "Marcellus"
       },
       "pack": {
-        "path": "packs/nouveau-2.zip",
-        "sha256": "5dc08a05c4e8fa4554c5464dda76bfcc49cd5713e5d280ea98e3897051b78cab",
+        "path": "packs/nouveau-3.zip",
+        "sha256": "4d5068ff8857546f214fc5591bd60f4ecf6f0f4d7ed3dce35a15b2e894ea5399",
         "size": 49292,
-        "version": 2,
+        "version": 3,
         "minEngine": 1
       },
       "previews": [
@@ -5232,10 +5232,10 @@
         "titleFont": "Chewy"
       },
       "pack": {
-        "path": "packs/curiouscat-2.zip",
-        "sha256": "ab804fa2ee0f459c435f0cd148a7f5aab7ba080e26746088fa3b865bb660539d",
+        "path": "packs/curiouscat-3.zip",
+        "sha256": "83d85ea4b96202d866f5e51555cc39ae14b9896d23345705fd67cab3f2539397",
         "size": 21904,
-        "version": 2,
+        "version": 3,
         "minEngine": 25
       },
       "previews": [
@@ -5323,10 +5323,10 @@
         "titleFont": "Sniglet"
       },
       "pack": {
-        "path": "packs/blep-1.zip",
-        "sha256": "112e8424acb52a0c51cca83fb0351e2b1f5683ada05d4d0480c38588bb7f5d4a",
+        "path": "packs/blep-2.zip",
+        "sha256": "b344db6c7eea542ebb20e1a58c3574a6b836e658858d2f868b968626389bd23d",
         "size": 178584,
-        "version": 1,
+        "version": 2,
         "minEngine": 28
       },
       "previews": [
@@ -5368,10 +5368,10 @@
         "titleFont": "Lilita One"
       },
       "pack": {
-        "path": "packs/grumpypanda-2.zip",
-        "sha256": "226110af9027e4651d21bbd0be52666f32ceccfada263af39a4987d370919e48",
+        "path": "packs/grumpypanda-3.zip",
+        "sha256": "0d2bfd6784ffc841a27c8057ec86c057a2140724f2ed7e201e7ab46f7fc43d51",
         "size": 122375,
-        "version": 2,
+        "version": 3,
         "minEngine": 29
       },
       "previews": [
@@ -5413,10 +5413,10 @@
         "titleFont": "Berkshire Swash"
       },
       "pack": {
-        "path": "packs/papervillage-2.zip",
-        "sha256": "882d1f3a66d0d13485276752bd7af0b1057ced3a5916fa0cfedd1a8a1c703e14",
+        "path": "packs/papervillage-3.zip",
+        "sha256": "7a4b02bbacef297154840e03d873c5d5beee543487cff19e5ca5b305c2007f5b",
         "size": 173410,
-        "version": 2,
+        "version": 3,
         "minEngine": 31
       },
       "previews": [
@@ -5829,10 +5829,10 @@
         "titleFont": "Sniglet"
       },
       "pack": {
-        "path": "packs/easter-2.zip",
-        "sha256": "53720827deb39a433b23e3d71a119a693771d9f0da49b7f4e3a63c812696d14b",
+        "path": "packs/easter-3.zip",
+        "sha256": "d903cb7aaf3fa5829adbd1ee291f0d0b20845a050d5857043b1c936bcc98d72d",
         "size": 38124,
-        "version": 2,
+        "version": 3,
         "minEngine": 1
       },
       "previews": [
@@ -5886,10 +5886,10 @@
         "titleFont": "Cormorant"
       },
       "pack": {
-        "path": "packs/mothersday-3.zip",
-        "sha256": "5d8be69fc594eb8470d5c8e1c46d5d02f9029657f9a222187af5bf0e0469f8d4",
+        "path": "packs/mothersday-4.zip",
+        "sha256": "75c852c3fca058affe2beaf1490e929e909d0332a20a75f2a71dffb0a056108e",
         "size": 42102,
-        "version": 3,
+        "version": 4,
         "minEngine": 1
       },
       "previews": [
@@ -6034,10 +6034,10 @@
         "font": "Roboto Slab"
       },
       "pack": {
-        "path": "packs/july4-5.zip",
-        "sha256": "604213ccc82daa0d2e4fb0e17ca2039cf4fe87ba74eeb6f324743c3a42de8b73",
+        "path": "packs/july4-6.zip",
+        "sha256": "aa847c2e333c6384c5f391b566866e748c2d413dab2c1696d86a81010d9d9ceb",
         "size": 73028,
-        "version": 5,
+        "version": 6,
         "minEngine": 1
       },
       "previews": [
@@ -6254,10 +6254,10 @@
         "font": "Bitter"
       },
       "pack": {
-        "path": "packs/thanksgiving-3.zip",
-        "sha256": "6bf354819e625cf297d7fd319f85229bc0c410fa65b5aad92929dfbb3a76a462",
+        "path": "packs/thanksgiving-4.zip",
+        "sha256": "175c5da5c1aa86b374cffad7bbaf1cf08020e38ba05ca1bbf2cf56e2b7e587a4",
         "size": 48252,
-        "version": 3,
+        "version": 4,
         "minEngine": 1
       },
       "previews": [
@@ -6415,10 +6415,10 @@
         "titleFont": "Bubblegum Sans"
       },
       "pack": {
-        "path": "packs/snowbuddies-1.zip",
-        "sha256": "857301e03705a622a9ae010baaee273eabfd28c1451a05a64a7410ac2387067e",
+        "path": "packs/snowbuddies-2.zip",
+        "sha256": "1413de52f6499905cf439e045b091b0b80755eccfd048dc2bed5dba1a2fc584e",
         "size": 146459,
-        "version": 1,
+        "version": 2,
         "minEngine": 24
       },
       "previews": [
@@ -6506,10 +6506,10 @@
         "titleFont": "Cormorant Garamond"
       },
       "pack": {
-        "path": "packs/latte-2.zip",
-        "sha256": "d61ba4a4d447bef5ce883d94f8e593dc6698a33713f5b9a7a2af85e22ad9c59c",
+        "path": "packs/latte-3.zip",
+        "sha256": "24c33be12c90f9bd0e6d426653faed63fddd72c330aa6da1af849ebf3f815cea",
         "size": 38445,
-        "version": 2,
+        "version": 3,
         "minEngine": 1
       },
       "previews": [
@@ -6600,10 +6600,10 @@
         "titleFont": "Marcellus"
       },
       "pack": {
-        "path": "packs/desertglow-3.zip",
-        "sha256": "73c8ac2a803ed2cad102d801a1f9f5580192b17543996aff2b09c53571b9ec7e",
+        "path": "packs/desertglow-4.zip",
+        "sha256": "e2064b7beb11c7c06e8a7e0f95c7c961852267e115f6d7afe084d45ac1209040",
         "size": 270951,
-        "version": 3,
+        "version": 4,
         "minEngine": 18
       },
       "previews": [
@@ -6646,10 +6646,10 @@
         "titleFont": "Caveat Brush"
       },
       "pack": {
-        "path": "packs/coffeebooks-2.zip",
-        "sha256": "b428e32876c3c3af042528ad7f9647c32a00aaae4884f2bd7b62f1f65cfa04e7",
+        "path": "packs/coffeebooks-3.zip",
+        "sha256": "1959b7a415e17bb07497197cfd8e155e55924fb4ea8c960b446060000b2b3086",
         "size": 284938,
-        "version": 2,
+        "version": 3,
         "minEngine": 17
       },
       "previews": [
@@ -6737,10 +6737,10 @@
         "titleFont": "Bangers"
       },
       "pack": {
-        "path": "packs/allgood-3.zip",
-        "sha256": "c4fdf83968cb538e984b6a0c8fdd66c8aeca1a7a895965513331fe16a61096aa",
+        "path": "packs/allgood-4.zip",
+        "sha256": "90bf2ec7a011e74b4e87c9513c9b315aaba9c8d7e50d07e158a28bd07584aaa9",
         "size": 50161,
-        "version": 3,
+        "version": 4,
         "minEngine": 13
       },
       "previews": [
@@ -6829,10 +6829,10 @@
         "titleFont": "Cinzel"
       },
       "pack": {
-        "path": "packs/tarot-4.zip",
-        "sha256": "d1488e5104ce9c3c4210d4ec87a2e52b69530a1e3b4acc41c743fe1637aba579",
+        "path": "packs/tarot-5.zip",
+        "sha256": "87ee92eeea13cc4659a58fd89d34ab0fbfd10269693dba904825a716b07c7cdd",
         "size": 89882,
-        "version": 4,
+        "version": 5,
         "minEngine": 1
       },
       "previews": [
@@ -6917,10 +6917,10 @@
         "font": "Averia Serif Libre"
       },
       "pack": {
-        "path": "packs/cottage-1.zip",
-        "sha256": "3f84567c53ac61b8dc99bf49f73c32a230855cfcf844970cb3394c25d44c242b",
+        "path": "packs/cottage-2.zip",
+        "sha256": "e576a9b006502e289a424e14d31655337bfa5d6c4c74a127a3a75869f789a82b",
         "size": 46426,
-        "version": 1,
+        "version": 2,
         "minEngine": 1
       },
       "previews": [
@@ -6961,10 +6961,10 @@
         "font": "EB Garamond"
       },
       "pack": {
-        "path": "packs/academia-2.zip",
-        "sha256": "ca7fca07daf76bd0a5f322e53de7dc351de20001b0f414d535694bb2e56d1eab",
+        "path": "packs/academia-3.zip",
+        "sha256": "66395362047fa9004f2ff74cfb81114791bb3b721b3e89c5efcb606e7b65d5dd",
         "size": 31715,
-        "version": 2,
+        "version": 3,
         "minEngine": 1
       },
       "previews": [
@@ -7054,10 +7054,10 @@
         "titleFont": "Grandstander"
       },
       "pack": {
-        "path": "packs/latenight-2.zip",
-        "sha256": "35b32e8ec608b4abfdd742af7f3a7e0d737d9996bbf293f6e8cfc06a0ffc968d",
+        "path": "packs/latenight-3.zip",
+        "sha256": "c6546dbe0a2082e0e9b697cee3e57e29bd0a2f60918d5fe58eed882897679241",
         "size": 59461,
-        "version": 2,
+        "version": 3,
         "minEngine": 24
       },
       "previews": [
@@ -7101,10 +7101,10 @@
         "titleFont": "Bebas Neue"
       },
       "pack": {
-        "path": "packs/offthemap-2.zip",
-        "sha256": "561546becc73820873a00381cf79a1c836ac252fcb7478e663c6adea30476171",
+        "path": "packs/offthemap-3.zip",
+        "sha256": "5cbfd6afef07964e6b3b12411ca2aa158989769919a2661df6f669e7d0507222",
         "size": 96367,
-        "version": 2,
+        "version": 3,
         "minEngine": 21
       },
       "previews": [
@@ -7146,10 +7146,10 @@
         "titleFont": "Bangers"
       },
       "pack": {
-        "path": "packs/letitout-1.zip",
-        "sha256": "543dafe1f517902fed2cd03d6b804afd0566bb224d3eeffcef64016e1ed35e64",
+        "path": "packs/letitout-2.zip",
+        "sha256": "0219838c5b82bce3bacca61219ba75c0eead5ee71981f9716dde7d7ca1b25db1",
         "size": 141373,
-        "version": 1,
+        "version": 2,
         "minEngine": 19
       },
       "previews": [
@@ -7268,10 +7268,10 @@
         "titleFont": "Staatliches"
       },
       "pack": {
-        "path": "packs/pitstop-2.zip",
-        "sha256": "cbf80f0103216cf2af626f082f431090f5dfa2ffbfdd9c1965c70edc8c1664b1",
+        "path": "packs/pitstop-3.zip",
+        "sha256": "2032060687f813245fa27d4694c975f36baffb48c8f21fd5c7e061a1b1118520",
         "size": 276369,
-        "version": 2,
+        "version": 3,
         "minEngine": 15
       },
       "previews": [
@@ -7315,10 +7315,10 @@
         "titleFont": "Oswald"
       },
       "pack": {
-        "path": "packs/liberty-3.zip",
-        "sha256": "5b6d7f2990dcb7235fb1c10d3bd7d1bac03ae5d6b315f8a61a3f4bea1e41988e",
+        "path": "packs/liberty-4.zip",
+        "sha256": "e3cab4f8f507cefa77e388a55a4bf57bd0d627b018a86ffa23063262915d3dff",
         "size": 294726,
-        "version": 3,
+        "version": 4,
         "minEngine": 14
       },
       "previews": [
@@ -7361,10 +7361,10 @@
         "titleFont": "Bebas Neue"
       },
       "pack": {
-        "path": "packs/openroad-3.zip",
-        "sha256": "6816738dabdb7e93a4f5a0b7a9278c2ac6c65f3388511795640438ebbfa028d2",
+        "path": "packs/openroad-4.zip",
+        "sha256": "bb86eacd0149faa367c5dfcc02f9989d64131fb8ad1dd226f3974237af84a891",
         "size": 224773,
-        "version": 3,
+        "version": 4,
         "minEngine": 12
       },
       "previews": [
@@ -7408,10 +7408,10 @@
         "titleFont": "Monoton"
       },
       "pack": {
-        "path": "packs/mixtape-4.zip",
-        "sha256": "dfa73d55a0e48e88e759d473d79d53ffef429a8a1fe105a3efdfaa6e7619da4d",
+        "path": "packs/mixtape-5.zip",
+        "sha256": "429c7bcd0701243bb6fecebf2d7852a8e21a6187f3bc49c4348f39e9d9d52330",
         "size": 191936,
-        "version": 4,
+        "version": 5,
         "minEngine": 12
       },
       "previews": [
@@ -7496,10 +7496,10 @@
         "titleFont": "Abril Fatface"
       },
       "pack": {
-        "path": "packs/oldtown-2.zip",
-        "sha256": "dcdd9b05ad61b4342430658d4973af91b72fbd6ff8a3e32f3eea18499c22cc6f",
+        "path": "packs/oldtown-3.zip",
+        "sha256": "4b027c05b97483083e7137ab4caed85c2c7900c97c2a987e6b00fc40d6cc9c8b",
         "size": 159150,
-        "version": 2,
+        "version": 3,
         "minEngine": 10
       },
       "previews": [
@@ -7590,10 +7590,10 @@
         "titleFont": "Architects Daughter"
       },
       "pack": {
-        "path": "packs/blueprint-3.zip",
-        "sha256": "d903850da71843ea55beca0f8be744dd88fc20ff6d77e77e247329c0aed12145",
+        "path": "packs/blueprint-4.zip",
+        "sha256": "30ac46fd2b268dc4377fa31c62f0a3689ca5796e9733be13a59fdb2560d133f2",
         "size": 81257,
-        "version": 3,
+        "version": 4,
         "minEngine": 1
       },
       "previews": [
@@ -7632,10 +7632,10 @@
         "font": "Josefin Sans"
       },
       "pack": {
-        "path": "packs/midcentury-1.zip",
-        "sha256": "b11453cc423183c2ac90bb7219701b072a70bdb3b80b0b788c3331da0cd01e29",
+        "path": "packs/midcentury-2.zip",
+        "sha256": "385019eae8d04c3ea2ecab8c795fcdcf833aa5c6368ebac3b0f1ddc9a3926338",
         "size": 53907,
-        "version": 1,
+        "version": 2,
         "minEngine": 1
       },
       "previews": [
@@ -7784,10 +7784,10 @@
         "titleFont": "Rye"
       },
       "pack": {
-        "path": "packs/dustrust-2.zip",
-        "sha256": "87a00d0151c51ad45c0ad14c737c6a08b40001dfd6ceed77f916b59eca599d5c",
+        "path": "packs/dustrust-3.zip",
+        "sha256": "d3f435e8bf1f0ad495b6536e4bb5b74bf5c03b63cb7298b1e3def66c4f03ce20",
         "size": 270155,
-        "version": 2,
+        "version": 3,
         "minEngine": 33
       },
       "previews": [
@@ -8022,10 +8022,10 @@
         "titleFont": "Permanent Marker"
       },
       "pack": {
-        "path": "packs/football-6.zip",
-        "sha256": "8105507c74f9c6e072e879fb22b7c0688bae7cb604bb5980c7ead003984b053f",
+        "path": "packs/football-7.zip",
+        "sha256": "49ebbfb9e3e15dc091bb7be6e941467700452706f917c90f19465e22f0442372",
         "size": 275907,
-        "version": 6,
+        "version": 7,
         "minEngine": 23
       },
       "previews": [
@@ -8454,10 +8454,10 @@
         "titleFont": "Kaushan Script"
       },
       "pack": {
-        "path": "packs/bunnyhop-2.zip",
-        "sha256": "8dbc5aa95135fd3986c5613fc6687df20403704ae641547779a51df2517d0765",
+        "path": "packs/bunnyhop-3.zip",
+        "sha256": "ade0204b68eca030abefd217da073fd809d9cd035ac11c2cbc2d1df29ecd1fa3",
         "size": 98078,
-        "version": 2,
+        "version": 3,
         "minEngine": 25
       },
       "previews": [
@@ -8503,10 +8503,10 @@
         "titleFont": "Knewave"
       },
       "pack": {
-        "path": "packs/bullish-2.zip",
-        "sha256": "bb08dcf0dfd0145259e1a69a2d0c23ae7160fd2566388aa6a60417d22e6de126",
+        "path": "packs/bullish-3.zip",
+        "sha256": "20e84b0d796ec70241f01cfe39c688b27ed7d9d0d2e86a900dc5a5272f73bc3c",
         "size": 107845,
-        "version": 2,
+        "version": 3,
         "minEngine": 25
       },
       "previews": [
@@ -8551,10 +8551,10 @@
         "titleFont": "IM Fell English"
       },
       "pack": {
-        "path": "packs/inventor-2.zip",
-        "sha256": "77044a42b92b430c3625da8fb70c317d66091c4c8315e40488bb5d6bde37d942",
+        "path": "packs/inventor-3.zip",
+        "sha256": "e60682b167a9e005037f2e0a3dccc08b1faca1da0cb075968f3174190298686a",
         "size": 238943,
-        "version": 2,
+        "version": 3,
         "minEngine": 34
       },
       "previews": [
@@ -8599,10 +8599,10 @@
         "titleFont": "Fredericka the Great"
       },
       "pack": {
-        "path": "packs/eureka-2.zip",
-        "sha256": "93ff0033c223dd615f48ac1aa62b3baafc33978a59f1728133849ac81d73a875",
+        "path": "packs/eureka-3.zip",
+        "sha256": "16a92dff66344d14e83d99f8846c91e15fbb5433c5a8b0c51f31f83282111176",
         "size": 257189,
-        "version": 2,
+        "version": 3,
         "minEngine": 36
       },
       "previews": [
@@ -8689,10 +8689,10 @@
         "titleFont": "Russo One"
       },
       "pack": {
-        "path": "packs/mecha-4.zip",
-        "sha256": "0a002c0679df6906600d6cbb60666080b2905b9ee8e0344b7c0e1e2efc6c1683",
+        "path": "packs/mecha-5.zip",
+        "sha256": "5db76fb830c68376a984a67442b6adbae6358bafff5c33ab16fef4cea56544b5",
         "size": 244130,
-        "version": 4,
+        "version": 5,
         "minEngine": 26
       },
       "previews": [
