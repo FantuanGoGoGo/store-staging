@@ -23,7 +23,7 @@ IN_BROWSER = sys.platform == 'emscripten'
 
 def built_from(catalog):
     ''
-    return {'themes': [{k: t[k] for k in ('id', 'pack', 'look', 'previews') if k in t} for t in catalog['themes']]}
+    return {'themes': [{k: t[k] for k in ('id', 'pack', 'look', 'previews', 'appkitPreviews') if k in t} for t in catalog['themes']]}
 
 
 def named(catalog):
@@ -33,6 +33,7 @@ def named(catalog):
         if t.get('pack'):
             paths.add(t['pack']['path'])
         paths.update(t.get('previews', []))
+        paths.update(t.get('appkitPreviews', []))
     return paths
 
 

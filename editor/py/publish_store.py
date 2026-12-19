@@ -114,7 +114,7 @@ def main():
         if old is None:
             raise SystemExit(f'publish: {name} has no history/catalog-{rev}.json')
         catalog = json.loads(old)
-        missing = [p for t in catalog['themes'] for p in ([t['pack']['path']] if t.get('pack') else []) + t.get('previews', []) if not place.has(p)]
+        missing = [p for t in catalog['themes'] for p in ([t['pack']['path']] if t.get('pack') else []) + t.get('previews', []) + t.get('appkitPreviews', []) if not place.has(p)]
         if missing:
             raise SystemExit(f'publish: revision {rev} names files {name} no longer has: {", ".join(missing[:5])}')
         catalog['revision'] = max(catalog['revision'], live.get('revision', 0)) + 1
