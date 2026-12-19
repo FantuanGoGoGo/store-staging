@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "revision": 85,
+  "revision": 86,
   "revoked": [
     "showa",
     "citypop",
@@ -4539,10 +4539,10 @@
         "titleFont": "Playfair Display"
       },
       "pack": {
-        "path": "packs/volcano-3.zip",
-        "sha256": "cd8bcaa3228be67e237785785062a3ecc087f67edecdd8590d2b294b3ddfcdcb",
+        "path": "packs/volcano-4.zip",
+        "sha256": "f13eb59b529ad5736c8b4c5d9251ed1cd6a691d65181f5870d0f75c9b9fa64ff",
         "size": 254240,
-        "version": 3,
+        "version": 4,
         "minEngine": 12
       },
       "previews": [
