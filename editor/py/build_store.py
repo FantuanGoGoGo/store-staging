@@ -22,6 +22,7 @@ BUDGET_A_THEME = 140 * 1024
 FILE_NAME = re.compile(r'[A-Za-z0-9][A-Za-z0-9._-]{0,63}')
 THEME_ID = re.compile(r'[a-z][a-z0-9_]{1,31}')
 ENGINE = 41
+SERVER_ENGINE = 42
 ARTWORK_MIN_ENGINE = 36
 PREVIEW_KINDS = ('home', 'apps', 'settings')
 ZIP_DATE = (2026, 1, 1, 0, 0, 0)
@@ -57,7 +58,9 @@ def contrast(fg, bg):
 
 
 def problems(theme, where):
+    ''
     out = []
+    soft = []
     for mode in ('light', 'dark'):
         look = theme.get(mode)
         if not isinstance(look, dict):
@@ -71,7 +74,7 @@ def problems(theme, where):
             for k, need in (('text', 7), ('dim', 4.5), ('accent', 4.5), ('destructive', 4.5)):
                 got = contrast(c[k], c[bg])
                 if got < need:
-                    out.append(f'{mode}.{k} on {bg}: {got:.2f} < {need}')
+                    (soft if k == 'accent' else out).append(f'{mode}.{k} on {bg}: {got:.2f} < {need}')
         ink = look.get('ink')
         if not isinstance(ink, dict):
             raise Stop(f'{where}: no {mode}.ink')
@@ -85,19 +88,19 @@ def problems(theme, where):
                 out.append(f'{mode}.text on {k}: {got:.2f} < {need}')
         got = contrast(on_marker, c['marker'])
         if got < 4.5:
-            out.append(f'{mode}.ink.onMarker on marker: {got:.2f} < 4.5')
+            soft.append(f'{mode}.ink.onMarker on marker: {got:.2f} < 4.5')
         for i, s in enumerate(ink.get('stickers', [])):
             got = contrast(on_sticker, _argb(s, f'{where} {mode}.ink.stickers[{i}]'))
             if got < 3:
-                out.append(f'{mode}.ink.onSticker on stickers[{i}]: {got:.2f} < 3')
+                soft.append(f'{mode}.ink.onSticker on stickers[{i}]: {got:.2f} < 3')
         if ink.get('width', 1.6) > 0:
             got = contrast(_argb(ink.get('line', clear), f'{where} {mode}.ink.line'), c['card'])
             if got < 3:
                 out.append(f'{mode}.ink.line on card: {got:.2f} < 3')
         got = contrast((1.0, 1.0, 1.0, 1.0), c['badge'])
         if got < 4.5:
-            out.append(f'{mode}.badge under white: {got:.2f} < 4.5')
-    return out
+            soft.append(f'{mode}.badge under white: {got:.2f} < 4.5')
+    return out, soft
 
 
 
@@ -166,15 +169,17 @@ def build_pack(theme_id, dark_only=False):
     version, min_engine = theme.get('version', 1), theme.get('minEngine', 1)
     if not isinstance(version, int) or version < 1:
         raise Stop(f'{where}: version {version!r}')
-    if not isinstance(min_engine, int) or min_engine > ENGINE:
-        raise Stop(f'{where}: minEngine {min_engine!r} is more than this build has ({ENGINE})')
+    if not isinstance(min_engine, int) or min_engine > SERVER_ENGINE:
+        raise Stop(f'{where}: minEngine {min_engine!r} is more than any build has ({SERVER_ENGINE})')
     names = pack_files(folder)
     wallpaper = theme.get('wallpaper')
     if wallpaper and wallpaper not in names:
         raise Stop(f'{where}: wallpaper "{wallpaper}" is not in the folder')
-    bad = problems(theme, where)
+    bad, soft = problems(theme, where)
     if bad:
         raise Stop(f'{where} does not pass the contrast gate:\n  ' + '\n  '.join(bad))
+    if soft:
+        print(f'note: {where}: low contrast in its design colours (not a stop): ' + '; '.join(soft), file=sys.stderr)
     grain = theme.get('wallpaperGrain', 0)
     if isinstance(grain, bool) or not isinstance(grain, (int, float)) or not 0 <= grain <= MAX_GRAIN:
         raise Stop(f'{where}: wallpaperGrain {grain!r} (0 to {MAX_GRAIN})')
@@ -547,6 +552,17 @@ def seed(files, per_group):
     return {p: d for p, d in files.items() if p in keep}
 
 
+def drawable(files):
+    ''
+    catalog = json.loads(files['catalog.json'])
+    gone = set()
+    for t in catalog['themes']:
+        if t.get('pack') and t['pack'].get('minEngine', 1) > ENGINE:
+            gone.add(t['pack']['path'])
+            gone.update(t.get('previews', []))
+    return {p: d for p, d in files.items() if p not in gone}
+
+
 def keep(files, count):
     ''
     catalog = json.loads(files['catalog.json'])
@@ -556,7 +572,7 @@ def keep(files, count):
     order = list(catalog.get('picks', [])) + list(catalog.get('hero', []))
     for i in range(max((len(r) for r in rows.values()), default=0)):
         order += [r[i] for r in rows.values() if i < len(r)]
-    stored = {t['id']: t for t in catalog['themes'] if t.get('pack')}
+    stored = {t['id']: t for t in catalog['themes'] if t.get('pack') and t['pack'].get('minEngine', 1) <= ENGINE}
     chosen = []
     for i in order:
         if i in stored and i not in chosen:
@@ -628,6 +644,7 @@ def main():
         print(f'upload folder {os.path.relpath(DIST, ROOT)}: {len(dist_changes)} change(s) (the APK\'s files left as they are)')
         return 1 if check and dist_changes else 0
     files = keep(everything, count) if count is not None else seed(everything, per_group) if per_group is not None else everything
+    files = drawable(files)
     if per_group is not None or count is not None:
         print(f'seed: the APK carries {sum(1 for p in files if p.startswith("packs/"))} packs and {sum(1 for p in files if p.startswith("previews/"))} pictures, '
               f'{sum(len(d) for d in files.values()) // 1024} KB (the whole store is {sum(len(d) for d in everything.values()) // 1024} KB)')

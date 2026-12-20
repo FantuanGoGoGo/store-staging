@@ -17,7 +17,57 @@
     "hockey",
     "soccer",
     "racing",
-    "streetcourt"
+    "streetcourt",
+    "alabama",
+    "alaska",
+    "arizona",
+    "arkansas",
+    "california",
+    "colorado",
+    "connecticut",
+    "delaware",
+    "florida",
+    "georgia",
+    "hawaii",
+    "idaho",
+    "illinois",
+    "indiana",
+    "iowa",
+    "kansas",
+    "kentucky",
+    "louisiana",
+    "maine",
+    "maryland",
+    "massachusetts",
+    "michigan",
+    "minnesota",
+    "mississippi",
+    "missouri",
+    "montana",
+    "nebraska",
+    "nevada",
+    "new_hampshire",
+    "new_jersey",
+    "new_mexico",
+    "new_york",
+    "north_carolina",
+    "north_dakota",
+    "ohio",
+    "oklahoma",
+    "oregon",
+    "pennsylvania",
+    "rhode_island",
+    "south_carolina",
+    "south_dakota",
+    "tennessee",
+    "texas",
+    "utah",
+    "vermont",
+    "virginia",
+    "washington",
+    "west_virginia",
+    "wisconsin",
+    "wyoming"
   ],
   "themes": [
     {
@@ -28,11 +78,7 @@
       "group": "Holidays",
       "dark": true,
       "pack": true,
-      "holiday": {
-        "day": "01-01",
-        "lead": 6,
-        "tail": 2
-      },
+      "holiday": {"day": "01-01", "lead": 6, "tail": 2},
       "added": "2026-11-20"
     },
     {
@@ -82,11 +128,7 @@
       "tagline": "Paper hearts on strings, soft as a card someone made you.",
       "group": "Holidays",
       "pack": true,
-      "holiday": {
-        "day": "02-14",
-        "lead": 14,
-        "tail": 0
-      },
+      "holiday": {"day": "02-14", "lead": 14, "tail": 0},
       "added": "2026-11-20"
     },
     {
@@ -95,11 +137,7 @@
       "tagline": "Green hills, a rainbow, and the pot of gold at its end.",
       "group": "Holidays",
       "pack": true,
-      "holiday": {
-        "day": "03-17",
-        "lead": 14,
-        "tail": 0
-      },
+      "holiday": {"day": "03-17", "lead": 14, "tail": 0},
       "added": "2026-11-20"
     },
     {
@@ -127,11 +165,7 @@
       "tagline": "Papel picado over cactus and a desert sun.",
       "group": "Holidays",
       "pack": true,
-      "holiday": {
-        "day": "05-05",
-        "lead": 10,
-        "tail": 0
-      },
+      "holiday": {"day": "05-05", "lead": 10, "tail": 0},
       "added": "2026-11-20"
     },
     {
@@ -160,11 +194,7 @@
       "tagline": "Six ribbons of colour across a white page.",
       "group": "Holidays",
       "pack": true,
-      "holiday": {
-        "day": "06-01",
-        "lead": 7,
-        "tail": 29
-      },
+      "holiday": {"day": "06-01", "lead": 7, "tail": 29},
       "added": "2026-11-20"
     },
     {
@@ -174,11 +204,7 @@
       "group": "Holidays",
       "dark": true,
       "pack": true,
-      "holiday": {
-        "day": "06-19",
-        "lead": 10,
-        "tail": 0
-      },
+      "holiday": {"day": "06-19", "lead": 10, "tail": 0},
       "added": "2026-11-20"
     },
     {
@@ -189,11 +215,7 @@
       "group": "Holidays",
       "dark": true,
       "pack": true,
-      "holiday": {
-        "day": "07-04",
-        "lead": 14,
-        "tail": 1
-      },
+      "holiday": {"day": "07-04", "lead": 14, "tail": 1},
       "added": "2026-11-20"
     },
     {
@@ -204,11 +226,7 @@
       "group": "Holidays",
       "dark": true,
       "pack": true,
-      "holiday": {
-        "day": "10-31",
-        "lead": 30,
-        "tail": 0
-      },
+      "holiday": {"day": "10-31", "lead": 30, "tail": 0},
       "added": "2026-11-20"
     },
     {
@@ -219,11 +237,7 @@
       "group": "Holidays",
       "dark": true,
       "pack": true,
-      "holiday": {
-        "day": "11-01",
-        "lead": 10,
-        "tail": 1
-      },
+      "holiday": {"day": "11-01", "lead": 10, "tail": 1},
       "added": "2026-11-20"
     },
     {
@@ -297,470 +311,17 @@
       "tagline": "Pine green, deep red, and snow settling on the hills.",
       "group": "Holidays",
       "pack": true,
-      "holiday": {
-        "day": "12-25",
-        "lead": 30,
-        "tail": 1
-      },
+      "holiday": {"day": "12-25", "lead": 30, "tail": 1},
       "added": "2026-11-19"
     },
     {
-      "id": "alabama",
-      "title": "Alabama",
-      "tagline": "The moon rocket at Huntsville, standing over pines and cotton.",
-      "group": "50 States",
+      "id": "claygarden",
+      "title": "Clay Garden",
+      "tagline": "Plasticine hills, a smiling sun, tiles you could squish.",
+      "group": "Illustrated",
+      "dark": false,
       "pack": true,
-      "state": "AL",
-      "added": "2026-11-20"
-    },
-    {
-      "id": "alaska",
-      "title": "Alaska",
-      "tagline": "Northern lights on a white mountain. A moose crosses the ice.",
-      "group": "50 States",
-      "dark": true,
-      "pack": true,
-      "state": "AK",
-      "added": "2026-11-20"
-    },
-    {
-      "id": "arizona",
-      "title": "Arizona",
-      "tagline": "Saguaros holding the last of a desert sunset.",
-      "group": "50 States",
-      "pack": true,
-      "state": "AZ",
-      "added": "2026-11-20"
-    },
-    {
-      "id": "arkansas",
-      "title": "Arkansas",
-      "tagline": "Hawksbill Crag, out over an Ozark valley in fall.",
-      "group": "50 States",
-      "pack": true,
-      "state": "AR",
-      "added": "2026-11-20"
-    },
-    {
-      "id": "california",
-      "title": "California",
-      "tagline": "The red bridge at golden hour, poppies in front.",
-      "group": "50 States",
-      "pack": true,
-      "state": "CA",
-      "added": "2026-11-20"
-    },
-    {
-      "id": "colorado",
-      "title": "Colorado",
-      "tagline": "Two maroon peaks, a lake, and aspens gone gold.",
-      "group": "50 States",
-      "pack": true,
-      "state": "CO",
-      "added": "2026-11-20"
-    },
-    {
-      "id": "connecticut",
-      "title": "Connecticut",
-      "tagline": "A whaling ship at the seaport, masts above the fall maples.",
-      "group": "50 States",
-      "pack": true,
-      "state": "CT",
-      "added": "2026-11-20"
-    },
-    {
-      "id": "delaware",
-      "title": "Delaware",
-      "tagline": "Dawn at the breakwater light. Horseshoe crabs on wet sand.",
-      "group": "50 States",
-      "pack": true,
-      "state": "DE",
-      "added": "2026-11-20"
-    },
-    {
-      "id": "florida",
-      "title": "Florida",
-      "tagline": "An alligator on a sandbar. The flamingos keep their distance.",
-      "group": "50 States",
-      "pack": true,
-      "state": "FL",
-      "added": "2026-11-20"
-    },
-    {
-      "id": "georgia",
-      "title": "Georgia",
-      "tagline": "Ripe peaches on the bough, orchard rows on red clay.",
-      "group": "50 States",
-      "pack": true,
-      "state": "GA",
-      "added": "2026-11-20"
-    },
-    {
-      "id": "hawaii",
-      "title": "Hawaii",
-      "tagline": "A volcano glowing at dusk behind green cliffs and a waterfall.",
-      "group": "50 States",
-      "pack": true,
-      "state": "HI",
-      "added": "2026-11-20"
-    },
-    {
-      "id": "idaho",
-      "title": "Idaho",
-      "tagline": "The Sawtooths at dawn and, yes, a sack of potatoes.",
-      "group": "50 States",
-      "pack": true,
-      "state": "ID",
-      "added": "2026-11-20"
-    },
-    {
-      "id": "illinois",
-      "title": "Illinois",
-      "tagline": "The lakefront at dusk: the skyline, the wheel, a few sails.",
-      "group": "50 States",
-      "dark": true,
-      "pack": true,
-      "state": "IL",
-      "added": "2026-11-20"
-    },
-    {
-      "id": "indiana",
-      "title": "Indiana",
-      "tagline": "A hoop on a red barn and a dirt court in the corn.",
-      "group": "50 States",
-      "pack": true,
-      "state": "IN",
-      "added": "2026-11-20"
-    },
-    {
-      "id": "iowa",
-      "title": "Iowa",
-      "tagline": "A red barn, a silo, and corn as far as evening.",
-      "group": "50 States",
-      "pack": true,
-      "state": "IA",
-      "added": "2026-11-20"
-    },
-    {
-      "id": "kansas",
-      "title": "Kansas",
-      "tagline": "Sunflowers to the horizon under tall clouds.",
-      "group": "50 States",
-      "pack": true,
-      "state": "KS",
-      "added": "2026-11-20"
-    },
-    {
-      "id": "kentucky",
-      "title": "Kentucky",
-      "tagline": "Two horses and white plank fences in the bluegrass.",
-      "group": "50 States",
-      "pack": true,
-      "state": "KY",
-      "added": "2026-11-20"
-    },
-    {
-      "id": "louisiana",
-      "title": "Louisiana",
-      "tagline": "A brown pelican on a piling, cypresses hung with moss.",
-      "group": "50 States",
-      "pack": true,
-      "state": "LA",
-      "added": "2026-11-20"
-    },
-    {
-      "id": "maine",
-      "title": "Maine",
-      "tagline": "A lighthouse on the rocks at dusk, lobster buoys below.",
-      "group": "50 States",
-      "pack": true,
-      "state": "ME",
-      "added": "2026-11-20"
-    },
-    {
-      "id": "maryland",
-      "title": "Maryland",
-      "tagline": "A cottage lighthouse on the Chesapeake, and one blue crab.",
-      "group": "50 States",
-      "pack": true,
-      "state": "MD",
-      "added": "2026-11-20"
-    },
-    {
-      "id": "massachusetts",
-      "title": "Massachusetts",
-      "tagline": "A shingled windmill on the Cape. Offshore, a whale's tail.",
-      "group": "50 States",
-      "pack": true,
-      "state": "MA",
-      "added": "2026-11-20"
-    },
-    {
-      "id": "michigan",
-      "title": "Michigan",
-      "tagline": "The big bridge over the straits, a freighter passing under.",
-      "group": "50 States",
-      "pack": true,
-      "state": "MI",
-      "added": "2026-11-20"
-    },
-    {
-      "id": "minnesota",
-      "title": "Minnesota",
-      "tagline": "A loon on a moonlit lake, and a cabin with the light on.",
-      "group": "50 States",
-      "dark": true,
-      "pack": true,
-      "state": "MN",
-      "added": "2026-11-20"
-    },
-    {
-      "id": "mississippi",
-      "title": "Mississippi",
-      "tagline": "A riverboat at sunset, magnolias in bloom on the bank.",
-      "group": "50 States",
-      "pack": true,
-      "state": "MS",
-      "added": "2026-11-20"
-    },
-    {
-      "id": "missouri",
-      "title": "Missouri",
-      "tagline": "The arch over the riverfront at dusk, a steamer going by.",
-      "group": "50 States",
-      "dark": true,
-      "pack": true,
-      "state": "MO",
-      "added": "2026-11-20"
-    },
-    {
-      "id": "montana",
-      "title": "Montana",
-      "tagline": "Banded peaks over a turquoise lake. One mountain goat.",
-      "group": "50 States",
-      "pack": true,
-      "state": "MT",
-      "added": "2026-11-20"
-    },
-    {
-      "id": "nebraska",
-      "title": "Nebraska",
-      "tagline": "A chimney of rock at sunset, cranes overhead, a wagon going west.",
-      "group": "50 States",
-      "pack": true,
-      "state": "NE",
-      "added": "2026-11-20"
-    },
-    {
-      "id": "nevada",
-      "title": "Nevada",
-      "tagline": "The welcome sign lit up at dusk, a Joshua tree for company.",
-      "group": "50 States",
-      "pack": true,
-      "state": "NV",
-      "added": "2026-11-20"
-    },
-    {
-      "id": "new_hampshire",
-      "title": "New Hampshire",
-      "tagline": "The Old Man of the Mountain over fall woods and a covered bridge.",
-      "group": "50 States",
-      "pack": true,
-      "state": "NH",
-      "added": "2026-11-20"
-    },
-    {
-      "id": "new_jersey",
-      "title": "New Jersey",
-      "tagline": "The pier's Ferris wheel at sunset, umbrellas on the sand.",
-      "group": "50 States",
-      "pack": true,
-      "state": "NJ",
-      "added": "2026-11-20"
-    },
-    {
-      "id": "new_mexico",
-      "title": "New Mexico",
-      "tagline": "An adobe house hung with red chiles, balloons in the sky.",
-      "group": "50 States",
-      "pack": true,
-      "state": "NM",
-      "added": "2026-11-20"
-    },
-    {
-      "id": "new_york",
-      "title": "New York",
-      "tagline": "The skyline at dusk, the stone bridge, the statue in the harbor.",
-      "group": "50 States",
-      "dark": true,
-      "pack": true,
-      "state": "NY",
-      "added": "2026-11-20"
-    },
-    {
-      "id": "north_carolina",
-      "title": "North Carolina",
-      "tagline": "The striped light at Cape Hatteras, with dunes and surf.",
-      "group": "50 States",
-      "pack": true,
-      "state": "NC",
-      "added": "2026-11-20"
-    },
-    {
-      "id": "north_dakota",
-      "title": "North Dakota",
-      "tagline": "Badlands buttes in late light, a bison in the gold grass.",
-      "group": "50 States",
-      "pack": true,
-      "state": "ND",
-      "added": "2026-11-20"
-    },
-    {
-      "id": "ohio",
-      "title": "Ohio",
-      "tagline": "A buckeye branch, and an early biplane over the fields.",
-      "group": "50 States",
-      "pack": true,
-      "state": "OH",
-      "added": "2026-11-20"
-    },
-    {
-      "id": "oklahoma",
-      "title": "Oklahoma",
-      "tagline": "A prairie sunset behind a windmill and an oil derrick.",
-      "group": "50 States",
-      "pack": true,
-      "state": "OK",
-      "added": "2026-11-20"
-    },
-    {
-      "id": "oregon",
-      "title": "Oregon",
-      "tagline": "A snow volcano at sunrise, doubled in the lake. A beaver, too.",
-      "group": "50 States",
-      "pack": true,
-      "state": "OR",
-      "added": "2026-11-20"
-    },
-    {
-      "id": "pennsylvania",
-      "title": "Pennsylvania",
-      "tagline": "The Liberty Bell, with Independence Hall behind it.",
-      "group": "50 States",
-      "pack": true,
-      "state": "PA",
-      "added": "2026-11-20"
-    },
-    {
-      "id": "rhode_island",
-      "title": "Rhode Island",
-      "tagline": "Sailboats racing under the long bridge at golden hour.",
-      "group": "50 States",
-      "pack": true,
-      "state": "RI",
-      "added": "2026-11-20"
-    },
-    {
-      "id": "south_carolina",
-      "title": "South Carolina",
-      "tagline": "A palmetto and a crescent moon over pastel row houses.",
-      "group": "50 States",
-      "dark": true,
-      "pack": true,
-      "state": "SC",
-      "added": "2026-11-20"
-    },
-    {
-      "id": "south_dakota",
-      "title": "South Dakota",
-      "tagline": "Four presidents in granite, above dark pines.",
-      "group": "50 States",
-      "pack": true,
-      "state": "SD",
-      "added": "2026-11-20"
-    },
-    {
-      "id": "tennessee",
-      "title": "Tennessee",
-      "tagline": "A guitar on a rail fence, fireflies, the Smokies behind.",
-      "group": "50 States",
-      "dark": true,
-      "pack": true,
-      "state": "TN",
-      "added": "2026-11-20"
-    },
-    {
-      "id": "texas",
-      "title": "Texas",
-      "tagline": "A longhorn in the bluebonnets under a very wide sky.",
-      "group": "50 States",
-      "pack": true,
-      "state": "TX",
-      "added": "2026-11-20"
-    },
-    {
-      "id": "utah",
-      "title": "Utah",
-      "tagline": "A red stone arch under the Milky Way.",
-      "group": "50 States",
-      "dark": true,
-      "pack": true,
-      "state": "UT",
-      "added": "2026-11-20"
-    },
-    {
-      "id": "vermont",
-      "title": "Vermont",
-      "tagline": "Holsteins, a red sugar house, and maples in full color.",
-      "group": "50 States",
-      "pack": true,
-      "state": "VT",
-      "added": "2026-11-20"
-    },
-    {
-      "id": "virginia",
-      "title": "Virginia",
-      "tagline": "A cardinal on a dogwood bough, the Blue Ridge beyond.",
-      "group": "50 States",
-      "pack": true,
-      "state": "VA",
-      "added": "2026-11-20"
-    },
-    {
-      "id": "washington",
-      "title": "Washington",
-      "tagline": "A glaciered volcano over the islands. Orcas, and a ferry.",
-      "group": "50 States",
-      "pack": true,
-      "state": "WA",
-      "added": "2026-11-20"
-    },
-    {
-      "id": "west_virginia",
-      "title": "West Virginia",
-      "tagline": "The steel arch over the New River Gorge in fall.",
-      "group": "50 States",
-      "pack": true,
-      "state": "WV",
-      "added": "2026-11-20"
-    },
-    {
-      "id": "wisconsin",
-      "title": "Wisconsin",
-      "tagline": "A red dairy barn above a blue lake, cows on the hill.",
-      "group": "50 States",
-      "pack": true,
-      "state": "WI",
-      "added": "2026-11-20"
-    },
-    {
-      "id": "wyoming",
-      "title": "Wyoming",
-      "tagline": "The Tetons over a still lake, an old barn, one bison.",
-      "group": "50 States",
-      "pack": true,
-      "state": "WY",
-      "added": "2026-11-20"
+      "added": "2026-12-19"
     },
     {
       "id": "starry",

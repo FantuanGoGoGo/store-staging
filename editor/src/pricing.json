@@ -38,6 +38,7 @@
     "pitstop": "premium",
     "lonerider": "premium",
     "outrun": "premium",
+    "claygarden": "premium",
     "farout": "premium",
     "coffeebooks": "premium",
     "storybook": "premium",
@@ -65,7 +66,6 @@
   "free": {
     "groups": [
       "Clean",
-      "50 States",
       "Material"
     ],
     "firstOfGroup": 0,

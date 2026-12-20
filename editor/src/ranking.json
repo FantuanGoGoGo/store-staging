@@ -2,7 +2,6 @@
   "_doc": "What the store sells and how order (docs/xcore/theme-store-config-recommendation.md). Edit, then run tools/xcore_store/build_store.py (or local_cdn.py publish).",
   "groups": [
     "Clean",
-    "50 States",
     "Illustrated",
     "Holidays",
     "Mood",
@@ -11,9 +10,7 @@
     "Sci-fi & games",
     "Material"
   ],
-  "folded": [
-    "50 States"
-  ],
+  "folded": [],
   "picks": [
     "volcano",
     "crayon",
@@ -43,6 +40,7 @@
   ],
   "order": {
     "Illustrated": [
+      "claygarden",
       "mesa",
       "dinodoodle",
       "storybook",
@@ -141,63 +139,11 @@
       "thanksgiving",
       "hanukkah",
       "christmas"
-    ],
-    "50 States": [
-      "alabama",
-      "alaska",
-      "arizona",
-      "arkansas",
-      "california",
-      "colorado",
-      "connecticut",
-      "delaware",
-      "florida",
-      "georgia",
-      "hawaii",
-      "idaho",
-      "illinois",
-      "indiana",
-      "iowa",
-      "kansas",
-      "kentucky",
-      "louisiana",
-      "maine",
-      "maryland",
-      "massachusetts",
-      "michigan",
-      "minnesota",
-      "mississippi",
-      "missouri",
-      "montana",
-      "nebraska",
-      "nevada",
-      "new_hampshire",
-      "new_jersey",
-      "new_mexico",
-      "new_york",
-      "north_carolina",
-      "north_dakota",
-      "ohio",
-      "oklahoma",
-      "oregon",
-      "pennsylvania",
-      "rhode_island",
-      "south_carolina",
-      "south_dakota",
-      "tennessee",
-      "texas",
-      "utah",
-      "vermont",
-      "virginia",
-      "washington",
-      "west_virginia",
-      "wisconsin",
-      "wyoming"
     ]
   },
   "auto": {
     "holidayInSeason": true,
-    "userState": true,
+    "userState": false,
     "freeFirst": true
   }
 }
