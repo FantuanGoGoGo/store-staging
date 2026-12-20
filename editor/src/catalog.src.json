@@ -10,7 +10,14 @@
     "bunnyhop",
     "libertyposter",
     "desertglow",
-    "controlroom"
+    "controlroom",
+    "baseball",
+    "football",
+    "golf",
+    "hockey",
+    "soccer",
+    "racing",
+    "streetcourt"
   ],
   "themes": [
     {
@@ -754,62 +761,6 @@
       "pack": true,
       "state": "WY",
       "added": "2026-11-20"
-    },
-    {
-      "id": "football",
-      "title": "Football",
-      "tagline": "Marker lines, number 17 charging with the ball tucked in tight.",
-      "group": "Sports",
-      "pack": true,
-      "added": "2026-11-19"
-    },
-    {
-      "id": "baseball",
-      "title": "Baseball",
-      "tagline": "Marker lines, a pinstriped number 17 mid-swing, the ball already gone.",
-      "group": "Sports",
-      "pack": true,
-      "added": "2026-11-19"
-    },
-    {
-      "id": "golf",
-      "title": "Golf",
-      "tagline": "Marker lines, a full finish, the ball arcing for a far-off flag.",
-      "group": "Sports",
-      "pack": true,
-      "added": "2026-11-20"
-    },
-    {
-      "id": "hockey",
-      "title": "Hockey",
-      "tagline": "Marker lines, ice spraying, number 17's slap shot already gone.",
-      "group": "Sports",
-      "pack": true,
-      "added": "2026-11-20"
-    },
-    {
-      "id": "soccer",
-      "title": "Soccer",
-      "tagline": "Marker lines and number 17 in mid-air, the volley already gone.",
-      "group": "Sports",
-      "pack": true,
-      "added": "2026-11-20"
-    },
-    {
-      "id": "racing",
-      "title": "Racing",
-      "tagline": "Marker lines, number 17 drifting a kart round the last corner.",
-      "group": "Sports",
-      "pack": true,
-      "added": "2026-11-20"
-    },
-    {
-      "id": "streetcourt",
-      "title": "Street Court",
-      "tagline": "Marker lines, number 17 flying for the dunk on an outdoor hoop.",
-      "group": "Sports",
-      "pack": true,
-      "added": "2026-11-27"
     },
     {
       "id": "starry",

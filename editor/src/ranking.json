@@ -7,7 +7,6 @@
     "Holidays",
     "Mood",
     "Retro",
-    "Sports",
     "Ink & print",
     "Sci-fi & games",
     "Material"
@@ -96,15 +95,6 @@
       "brutal",
       "terminal",
       "eink"
-    ],
-    "Sports": [
-      "baseball",
-      "soccer",
-      "football",
-      "streetcourt",
-      "golf",
-      "hockey",
-      "racing"
     ],
     "Ink & print": [
       "bauhaus",

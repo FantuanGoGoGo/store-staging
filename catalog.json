@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "revision": 90,
+  "revision": 91,
   "revoked": [
     "showa",
     "citypop",
@@ -9,7 +9,14 @@
     "bunnyhop",
     "libertyposter",
     "desertglow",
-    "controlroom"
+    "controlroom",
+    "baseball",
+    "football",
+    "golf",
+    "hockey",
+    "soccer",
+    "racing",
+    "streetcourt"
   ],
   "billing": false,
   "groups": [
@@ -19,7 +26,6 @@
     "Holidays",
     "Mood",
     "Retro",
-    "Sports",
     "Ink & print",
     "Sci-fi & games",
     "Material"
@@ -1629,7 +1635,6 @@
       "minimal",
       "colorful",
       "holiday",
-      "sports",
       "art"
     ]
   },
@@ -7879,338 +7884,6 @@
         "live",
         "sky",
         "nature"
-      ]
-    },
-    {
-      "id": "baseball",
-      "title": "Baseball",
-      "tagline": "Marker lines, a pinstriped number 17 mid-swing, the ball already gone.",
-      "group": "Sports",
-      "added": "2026-11-19",
-      "look": {
-        "accent": "#CB3730",
-        "wall": [
-          "#FFFFFF",
-          "#F1F4F8",
-          "#7DB9E8",
-          "#D63A33"
-        ],
-        "wallDark": [
-          "#FFFFFF",
-          "#F1F4F8",
-          "#7DB9E8",
-          "#D63A33"
-        ],
-        "font": "Kalam",
-        "titleFont": "Permanent Marker"
-      },
-      "pack": {
-        "path": "packs/baseball-6.zip",
-        "sha256": "9be9a8cee0e47b7db128761b411844ae23bc5bd242feb951f3b7927dc6ee40c1",
-        "size": 220955,
-        "version": 6,
-        "minEngine": 22
-      },
-      "previews": [
-        "previews/baseball-home-9d5c8926.webp",
-        "previews/baseball-apps-12db4607.webp",
-        "previews/baseball-settings-29720640.webp"
-      ],
-      "price": null,
-      "tags": [
-        "baseball",
-        "cartoon",
-        "handdrawn",
-        "people",
-        "white",
-        "blue",
-        "sports",
-        "free",
-        "art"
-      ]
-    },
-    {
-      "id": "soccer",
-      "title": "Soccer",
-      "tagline": "Marker lines and number 17 in mid-air, the volley already gone.",
-      "group": "Sports",
-      "added": "2026-11-20",
-      "look": {
-        "accent": "#2A7D38",
-        "wall": [
-          "#FFFFFF",
-          "#F1F4F8",
-          "#6CC36A",
-          "#2E8B3E"
-        ],
-        "wallDark": [
-          "#FFFFFF",
-          "#F1F4F8",
-          "#6CC36A",
-          "#2E8B3E"
-        ],
-        "font": "Kalam",
-        "titleFont": "Permanent Marker"
-      },
-      "pack": {
-        "path": "packs/soccer-6.zip",
-        "sha256": "7f4aca7e030821c84ac0bac57644a59cc188b5a6a60e30955a91c4b5fa48c9c8",
-        "size": 244543,
-        "version": 6,
-        "minEngine": 23
-      },
-      "previews": [
-        "previews/soccer-home-0f595543.webp",
-        "previews/soccer-apps-597c28a9.webp",
-        "previews/soccer-settings-c890de17.webp"
-      ],
-      "price": null,
-      "tags": [
-        "soccer",
-        "cartoon",
-        "handdrawn",
-        "people",
-        "white",
-        "green",
-        "sports",
-        "free",
-        "art"
-      ]
-    },
-    {
-      "id": "football",
-      "title": "Football",
-      "tagline": "Marker lines, number 17 charging with the ball tucked in tight.",
-      "group": "Sports",
-      "added": "2026-11-19",
-      "look": {
-        "accent": "#AF531B",
-        "wall": [
-          "#FFFFFF",
-          "#F1F4F8",
-          "#D9A066",
-          "#B8571C"
-        ],
-        "wallDark": [
-          "#FFFFFF",
-          "#F1F4F8",
-          "#D9A066",
-          "#B8571C"
-        ],
-        "font": "Kalam",
-        "titleFont": "Permanent Marker"
-      },
-      "pack": {
-        "path": "packs/football-8.zip",
-        "sha256": "50c23910fe3947902946fa476d397bf761e9b7885cf8907ee8c3ff4f89e97f25",
-        "size": 275932,
-        "version": 8,
-        "minEngine": 23
-      },
-      "previews": [
-        "previews/football-home-61792165.webp",
-        "previews/football-apps-0703e39b.webp",
-        "previews/football-settings-52e7fc7c.webp"
-      ],
-      "price": "$0.99",
-      "tags": [
-        "football",
-        "cartoon",
-        "handdrawn",
-        "people",
-        "white",
-        "blue",
-        "sports",
-        "art"
-      ]
-    },
-    {
-      "id": "streetcourt",
-      "title": "Street Court",
-      "tagline": "Marker lines, number 17 flying for the dunk on an outdoor hoop.",
-      "group": "Sports",
-      "added": "2026-11-27",
-      "look": {
-        "accent": "#AC5316",
-        "wall": [
-          "#FFFFFF",
-          "#F1F4F8",
-          "#F39A2C",
-          "#C9611A"
-        ],
-        "wallDark": [
-          "#FFFFFF",
-          "#F1F4F8",
-          "#F39A2C",
-          "#C9611A"
-        ],
-        "font": "Kalam",
-        "titleFont": "Permanent Marker"
-      },
-      "pack": {
-        "path": "packs/streetcourt-8.zip",
-        "sha256": "05366d8d553ca228b869c5d40e216d3bd8603083cefe49314b026cd6fb31a1e8",
-        "size": 267131,
-        "version": 8,
-        "minEngine": 23
-      },
-      "previews": [
-        "previews/streetcourt-home-6a29c592.webp",
-        "previews/streetcourt-apps-53a6e611.webp",
-        "previews/streetcourt-settings-df95d78d.webp"
-      ],
-      "price": "$1.99",
-      "tags": [
-        "basketball",
-        "cartoon",
-        "handdrawn",
-        "people",
-        "city",
-        "orange",
-        "sports",
-        "art"
-      ]
-    },
-    {
-      "id": "golf",
-      "title": "Golf",
-      "tagline": "Marker lines, a full finish, the ball arcing for a far-off flag.",
-      "group": "Sports",
-      "added": "2026-11-20",
-      "look": {
-        "accent": "#388034",
-        "wall": [
-          "#FFFFFF",
-          "#F1F4F8",
-          "#5CC8B2",
-          "#3E8E3A"
-        ],
-        "wallDark": [
-          "#FFFFFF",
-          "#F1F4F8",
-          "#5CC8B2",
-          "#3E8E3A"
-        ],
-        "font": "Kalam",
-        "titleFont": "Permanent Marker"
-      },
-      "pack": {
-        "path": "packs/golf-6.zip",
-        "sha256": "a07105ba429a6823c33b48d5e214ccd334c86444db42a7728e97d8951c3ca008",
-        "size": 226806,
-        "version": 6,
-        "minEngine": 23
-      },
-      "previews": [
-        "previews/golf-home-edd1f57a.webp",
-        "previews/golf-apps-9a6296b8.webp",
-        "previews/golf-settings-2fc1ee51.webp"
-      ],
-      "price": "$0.99",
-      "tags": [
-        "golf",
-        "cartoon",
-        "handdrawn",
-        "people",
-        "white",
-        "green",
-        "sports",
-        "art"
-      ]
-    },
-    {
-      "id": "hockey",
-      "title": "Hockey",
-      "tagline": "Marker lines, ice spraying, number 17's slap shot already gone.",
-      "group": "Sports",
-      "added": "2026-11-20",
-      "look": {
-        "accent": "#CB3730",
-        "wall": [
-          "#FFFFFF",
-          "#F1F4F8",
-          "#E8605A",
-          "#D63A33"
-        ],
-        "wallDark": [
-          "#FFFFFF",
-          "#F1F4F8",
-          "#E8605A",
-          "#D63A33"
-        ],
-        "font": "Kalam",
-        "titleFont": "Permanent Marker"
-      },
-      "pack": {
-        "path": "packs/hockey-6.zip",
-        "sha256": "3d5ef9a710d12c9f12eed1202d71be41d7c959bbeb5af724f4e0ea584d6a7db3",
-        "size": 263727,
-        "version": 6,
-        "minEngine": 23
-      },
-      "previews": [
-        "previews/hockey-home-7a600d11.webp",
-        "previews/hockey-apps-ac2b0bc8.webp",
-        "previews/hockey-settings-241c2f8f.webp"
-      ],
-      "price": "$0.99",
-      "tags": [
-        "hockey",
-        "cartoon",
-        "handdrawn",
-        "people",
-        "winter",
-        "blue",
-        "sports",
-        "art"
-      ]
-    },
-    {
-      "id": "racing",
-      "title": "Racing",
-      "tagline": "Marker lines, number 17 drifting a kart round the last corner.",
-      "group": "Sports",
-      "added": "2026-11-20",
-      "look": {
-        "accent": "#D0352E",
-        "wall": [
-          "#FFFFFF",
-          "#F1F4F8",
-          "#F5C842",
-          "#D0352E"
-        ],
-        "wallDark": [
-          "#FFFFFF",
-          "#F1F4F8",
-          "#F5C842",
-          "#D0352E"
-        ],
-        "font": "Kalam",
-        "titleFont": "Permanent Marker"
-      },
-      "pack": {
-        "path": "packs/racing-6.zip",
-        "sha256": "845ff8454f2bbdc993a173a37c81963bc897650f8b184643bf697dc7dc213158",
-        "size": 257225,
-        "version": 6,
-        "minEngine": 23
-      },
-      "previews": [
-        "previews/racing-home-6feb209f.webp",
-        "previews/racing-apps-3b2d21ca.webp",
-        "previews/racing-settings-79958bca.webp"
-      ],
-      "price": "$0.99",
-      "tags": [
-        "racing",
-        "cars",
-        "cartoon",
-        "handdrawn",
-        "people",
-        "white",
-        "sports",
-        "vehicles",
-        "art"
       ]
     },
     {
