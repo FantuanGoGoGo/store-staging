@@ -145,15 +145,12 @@ def assemble(config):
     known = {t['id']: t for t in built()['themes']}
     themes = []
     for e in src['themes']:
-        out = {k: v for k, v in e.items() if k not in ('pack', 'previews', 'appkitPreviews')}
+        out = {k: v for k, v in e.items() if k not in ('pack', 'previews')}
         b = known.get(e['id'], {})
-        for k in ('look', 'pack'):
+        for k in ('look', 'pack', 'artworkPack'):
             if b.get(k):
                 out[k] = b[k]
         out['previews'] = b.get('previews', [])
-        # The AppKit line's own pictures; the XCore app ignores this field.
-        if b.get('appkitPreviews'):
-            out['appkitPreviews'] = b['appkitPreviews']
         themes.append(out)
     said = io.StringIO()
     try:

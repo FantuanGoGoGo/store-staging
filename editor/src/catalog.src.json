@@ -1,11 +1,16 @@
 {
   "_doc": "The themes themselves: what each is, its group, its pack (docs/xcore/theme-store-solution.md §3.1). Prices, order and badges are in pricing.json, ranking.json and promo.json.",
   "format": 1,
-  "revision": 19,
+  "revision": 26,
   "revoked": [
     "showa",
     "citypop",
-    "neonstreet"
+    "neonstreet",
+    "inventor",
+    "bunnyhop",
+    "libertyposter",
+    "desertglow",
+    "controlroom"
   ],
   "themes": [
     {
@@ -1027,6 +1032,16 @@
       "added": "2026-11-27"
     },
     {
+      "id": "outrun",
+      "title": "Outrun",
+      "moving": "Stars twinkle.",
+      "tagline": "A sunset over a neon grid, straight out of 1986.",
+      "group": "Retro",
+      "dark": true,
+      "pack": true,
+      "added": "2026-11-20"
+    },
+    {
       "id": "farout",
       "title": "Far Out",
       "tagline": "A ringed planet over a winding road, little rockets on their way. Far out.",
@@ -1063,15 +1078,6 @@
       "title": "Dino Doodle",
       "tagline": "A happy little dinosaur in pen, splashed with paint.",
       "group": "Illustrated",
-      "pack": true,
-      "added": "2026-11-27"
-    },
-    {
-      "id": "desertglow",
-      "title": "Desert Glow",
-      "tagline": "Saguaros and cholla glowing at sundown under a spire of rock.",
-      "group": "Mood",
-      "dark": true,
       "pack": true,
       "added": "2026-11-27"
     },
@@ -1138,14 +1144,6 @@
       "title": "Late Night",
       "tagline": "A sleepy cat, a desk lamp and the moon. Just one more email.",
       "group": "Mood",
-      "pack": true,
-      "added": "2026-11-30"
-    },
-    {
-      "id": "bunnyhop",
-      "title": "Bunny Hop",
-      "tagline": "A bunny mid-hop with a carrot, in quick black ink on rice paper.",
-      "group": "Ink & print",
       "pack": true,
       "added": "2026-11-30"
     },
@@ -1220,23 +1218,6 @@
       "title": "Dust & Rust",
       "tagline": "Rusted rails, smoke and a frontier map, inked like an old comic.",
       "group": "Retro",
-      "pack": true,
-      "added": "2026-11-30"
-    },
-    {
-      "id": "inventor",
-      "title": "Inventor's Notes",
-      "tagline": "Pencil sketches of old machines on a page of an inventor's notebook.",
-      "group": "Ink & print",
-      "pack": true,
-      "added": "2026-11-30"
-    },
-    {
-      "id": "controlroom",
-      "title": "Control Room",
-      "tagline": "A retro machine's control panel: dials, lamps and gauges in coral.",
-      "group": "Retro",
-      "dark": true,
       "pack": true,
       "added": "2026-11-30"
     },
@@ -1431,16 +1412,6 @@
       "added": "2026-11-27"
     },
     {
-      "id": "outrun",
-      "title": "Outrun",
-      "moving": "Stars twinkle.",
-      "tagline": "A sunset over a neon grid, straight out of 1986.",
-      "group": "Retro",
-      "dark": true,
-      "pack": true,
-      "added": "2026-11-20"
-    },
-    {
       "id": "hud",
       "title": "HUD",
       "tagline": "A cockpit display: thin cyan frames, tick marks, a radar.",
@@ -1519,6 +1490,15 @@
       "dark": true,
       "pack": true,
       "added": "2026-11-19"
+    },
+    {
+      "id": "antibes",
+      "title": "Antibes",
+      "tagline": "An aerial view of the Riviera, with striped parasols along a limestone quay.",
+      "group": "Retro",
+      "dark": false,
+      "pack": true,
+      "added": "2026-12-02"
     }
   ]
 }

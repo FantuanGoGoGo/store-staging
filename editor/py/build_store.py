@@ -21,7 +21,8 @@ BUDGET_PREVIEW = 160 * 1024
 BUDGET_A_THEME = 140 * 1024
 FILE_NAME = re.compile(r'[A-Za-z0-9][A-Za-z0-9._-]{0,63}')
 THEME_ID = re.compile(r'[a-z][a-z0-9_]{1,31}')
-ENGINE = 36
+ENGINE = 41
+ARTWORK_MIN_ENGINE = 36
 PREVIEW_KINDS = ('home', 'apps', 'settings')
 ZIP_DATE = (2026, 1, 1, 0, 0, 0)
 
@@ -441,6 +442,19 @@ def plan(dist_only=False):
             path = f'packs/{theme_id}-{version}.zip'
             files[path] = data
             out['pack'] = {'path': path, 'sha256': hashlib.sha256(data).hexdigest(), 'size': len(data), 'version': version, 'minEngine': min_engine}
+        elif os.path.isfile(os.path.join(SRC, 'artwork', theme_id, 'wallpaper.webp')):
+            version = 1
+            buffer = io.BytesIO()
+            with zipfile.ZipFile(buffer, 'w') as archive:
+                manifest = json.dumps({'renderer': theme_id, 'version': version}).encode()
+                archive.writestr(zipfile.ZipInfo('theme.json', ZIP_DATE), manifest)
+                with open(os.path.join(SRC, 'artwork', theme_id, 'wallpaper.webp'), 'rb') as picture:
+                    archive.writestr(zipfile.ZipInfo('wallpaper.webp', ZIP_DATE), picture.read())
+            data = buffer.getvalue()
+            sha = hashlib.sha256(data).hexdigest()
+            path = f'packs/{theme_id}-{sha[:12]}.zip'
+            files[path] = data
+            out['artworkPack'] = {'path': path, 'sha256': sha, 'size': len(data), 'version': version, 'minEngine': ARTWORK_MIN_ENGINE}
         elif theme_id in folders:
             raise Stop(f'catalog.src.json: "{theme_id}" has a folder in themes/ but does not say "pack": true')
         out['previews'] = [named[f'{theme_id}-{kind}.webp'] for kind in PREVIEW_KINDS if f'{theme_id}-{kind}.webp' in previews]
