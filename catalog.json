@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "revision": 94,
+  "revision": 96,
   "revoked": [
     "showa",
     "citypop",
@@ -1826,10 +1826,10 @@
         "titleFont": "Nunito"
       },
       "pack": {
-        "path": "packs/claygarden-10.zip",
-        "sha256": "c10c552a8ceb2712cd37f17a5acc161078b167dbc93b3de736f1ec59357973af",
-        "size": 281804,
-        "version": 10,
+        "path": "packs/claygarden-11.zip",
+        "sha256": "3ee62f7453f83db0c1a06fed97f289c93fae285a5d2fb9da7b4232db23887f6e",
+        "size": 281885,
+        "version": 11,
         "minEngine": 42
       },
       "previews": [
@@ -4228,10 +4228,10 @@
         "titleFont": "Noto Serif Display"
       },
       "pack": {
-        "path": "packs/summit-4.zip",
-        "sha256": "93bb61e6e69c470d09a876b8b201796b4a7fbfbb7ceb55b54a99b11c3c9a4718",
-        "size": 298102,
-        "version": 4,
+        "path": "packs/summit-5.zip",
+        "sha256": "6d8be45d3e77e6d51130411074333844e94b0e142603d34501d2193fcd06422f",
+        "size": 298175,
+        "version": 5,
         "minEngine": 43
       },
       "previews": [
@@ -5684,6 +5684,52 @@
         "dark",
         "live",
         "sky",
+        "nature"
+      ]
+    },
+    {
+      "id": "porcelain",
+      "title": "Porcelain",
+      "tagline": "Blue-and-white china on rice paper: the time on a painted plate, icons in glossy glazes under an ink-wash landscape.",
+      "group": "Ink & print",
+      "dark": false,
+      "added": "2026-12-21",
+      "look": {
+        "accent": "#2B4FA8",
+        "wall": [
+          "#F3EEE3",
+          "#E4DCCB",
+          "#9FB0C4",
+          "#D9502B"
+        ],
+        "wallDark": [
+          "#F3EEE3",
+          "#E4DCCB",
+          "#9FB0C4",
+          "#D9502B"
+        ],
+        "font": "Libre Baskerville",
+        "titleFont": "Libre Baskerville"
+      },
+      "pack": {
+        "path": "packs/porcelain-2.zip",
+        "sha256": "2bf681ebf8a87b6b8e37584e7442d6cd865bfdfc15b013cc54b9ebed0ae7d856",
+        "size": 272015,
+        "version": 2,
+        "minEngine": 44
+      },
+      "previews": [
+        "previews/porcelain-home-e3bcceb8.webp",
+        "previews/porcelain-apps-821e8689.webp"
+      ],
+      "price": "$1.99",
+      "tags": [
+        "art",
+        "flowers",
+        "mountains",
+        "blue",
+        "elegant",
+        "calm",
         "nature"
       ]
     },

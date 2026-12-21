@@ -743,6 +743,15 @@
       "added": "2026-12-01"
     },
     {
+      "id": "porcelain",
+      "title": "Porcelain",
+      "tagline": "Blue-and-white china on rice paper: the time on a painted plate, icons in glossy glazes under an ink-wash landscape.",
+      "group": "Ink & print",
+      "dark": false,
+      "pack": true,
+      "added": "2026-12-21"
+    },
+    {
       "id": "summit",
       "title": "Summit",
       "tagline": "A sunset peak above the clouds, the time behind it. Icons lit like neon under frosted glass.",
