@@ -743,6 +743,15 @@
       "added": "2026-12-01"
     },
     {
+      "id": "summit",
+      "title": "Summit",
+      "tagline": "A sunset peak above the clouds, the time behind it. Icons lit like neon under frosted glass.",
+      "group": "Mood",
+      "dark": true,
+      "pack": true,
+      "added": "2026-12-19"
+    },
+    {
       "id": "aurora",
       "title": "Aurora",
       "moving": "Stars twinkle over the aurora.",

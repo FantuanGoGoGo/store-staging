@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "revision": 92,
+  "revision": 93,
   "revoked": [
     "showa",
     "citypop",
@@ -1826,10 +1826,10 @@
         "titleFont": "Nunito"
       },
       "pack": {
-        "path": "packs/claygarden-8.zip",
-        "sha256": "def26a5761a03c59fb0a9e8ade3fecdeac3adb4fe79e3fb46124d6cef88b0f82",
+        "path": "packs/claygarden-9.zip",
+        "sha256": "22857c7ed112e8b8076ad708bfbca2e56d898700806194fc0af170a69edb2132",
         "size": 281805,
-        "version": 8,
+        "version": 9,
         "minEngine": 42
       },
       "previews": [
@@ -4201,6 +4201,52 @@
         "cartoon",
         "holiday",
         "animals"
+      ]
+    },
+    {
+      "id": "summit",
+      "title": "Summit",
+      "tagline": "A sunset peak above the clouds, the time behind it. Icons lit like neon under frosted glass.",
+      "group": "Mood",
+      "dark": true,
+      "added": "2026-12-19",
+      "look": {
+        "accent": "#FFB547",
+        "wall": [
+          "#16204A",
+          "#2B3A78",
+          "#F2A34A",
+          "#FFD48A"
+        ],
+        "wallDark": [
+          "#16204A",
+          "#2B3A78",
+          "#F2A34A",
+          "#FFD48A"
+        ],
+        "font": "Inter",
+        "titleFont": "Noto Serif Display"
+      },
+      "pack": {
+        "path": "packs/summit-3.zip",
+        "sha256": "b5f2880fc56b83b606f70790fffffa4ddc469d71dc733613966dad2046b325f8",
+        "size": 298104,
+        "version": 3,
+        "minEngine": 43
+      },
+      "previews": [
+        "previews/summit-home-3d3843fd.webp",
+        "previews/summit-apps-b44ae5c8.webp"
+      ],
+      "price": "$1.99",
+      "tags": [
+        "mountains",
+        "sunset",
+        "photo",
+        "nature",
+        "elegant",
+        "dark",
+        "sky"
       ]
     },
     {
