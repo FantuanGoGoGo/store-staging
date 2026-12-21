@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "revision": 93,
+  "revision": 94,
   "revoked": [
     "showa",
     "citypop",
@@ -1826,10 +1826,10 @@
         "titleFont": "Nunito"
       },
       "pack": {
-        "path": "packs/claygarden-9.zip",
-        "sha256": "22857c7ed112e8b8076ad708bfbca2e56d898700806194fc0af170a69edb2132",
-        "size": 281805,
-        "version": 9,
+        "path": "packs/claygarden-10.zip",
+        "sha256": "c10c552a8ceb2712cd37f17a5acc161078b167dbc93b3de736f1ec59357973af",
+        "size": 281804,
+        "version": 10,
         "minEngine": 42
       },
       "previews": [
@@ -4228,10 +4228,10 @@
         "titleFont": "Noto Serif Display"
       },
       "pack": {
-        "path": "packs/summit-3.zip",
-        "sha256": "b5f2880fc56b83b606f70790fffffa4ddc469d71dc733613966dad2046b325f8",
-        "size": 298104,
-        "version": 3,
+        "path": "packs/summit-4.zip",
+        "sha256": "93bb61e6e69c470d09a876b8b201796b4a7fbfbb7ceb55b54a99b11c3c9a4718",
+        "size": 298102,
+        "version": 4,
         "minEngine": 43
       },
       "previews": [
