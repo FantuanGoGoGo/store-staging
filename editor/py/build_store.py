@@ -24,7 +24,7 @@ THEME_ID = re.compile(r'[a-z][a-z0-9_]{1,31}')
 ENGINE = 41
 SERVER_ENGINE = 47
 ARTWORK_MIN_ENGINE = 36
-PREVIEW_KINDS = ('home', 'apps', 'settings')
+PREVIEW_KINDS = ('home', 'inbox', 'library')
 ZIP_DATE = (2026, 1, 1, 0, 0, 0)
 
 

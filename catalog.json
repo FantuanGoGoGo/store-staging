@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "revision": 98,
+  "revision": 99,
   "revoked": [
     "showa",
     "citypop",
@@ -1752,8 +1752,9 @@
       "group": "Clean",
       "added": "2026-11-19",
       "previews": [
-        "previews/oneui-home-1b3b471a.webp",
-        "previews/oneui-apps-3ab6a50d.webp"
+        "previews/oneui-home-56974b28.webp",
+        "previews/oneui-inbox-b2143b1c.webp",
+        "previews/oneui-library-627c5377.webp"
       ],
       "price": null,
       "tags": [
@@ -1769,8 +1770,9 @@
       "group": "Clean",
       "added": "2026-11-19",
       "previews": [
-        "previews/pixel-home-b160f9c1.webp",
-        "previews/pixel-apps-bb8a5020.webp"
+        "previews/pixel-home-62d96fd6.webp",
+        "previews/pixel-inbox-4a7714c3.webp",
+        "previews/pixel-library-49aeaa4e.webp"
       ],
       "price": null,
       "tags": [
@@ -1812,8 +1814,9 @@
         "minEngine": 42
       },
       "previews": [
-        "previews/claygarden-home-582adcb1.webp",
-        "previews/claygarden-apps-ac1c4add.webp"
+        "previews/claygarden-home-e0919bc9.webp",
+        "previews/claygarden-inbox-dc58c733.webp",
+        "previews/claygarden-library-976e7171.webp"
       ],
       "price": "$1.99",
       "tags": [
@@ -1855,8 +1858,9 @@
         "minEngine": 6
       },
       "previews": [
-        "previews/pillowfight-home-3b6d5f80.webp",
-        "previews/pillowfight-apps-6545a78a.webp"
+        "previews/pillowfight-home-633173bc.webp",
+        "previews/pillowfight-inbox-4d2450c0.webp",
+        "previews/pillowfight-library-455552e0.webp"
       ],
       "price": "$1.99",
       "hot": true,
@@ -1903,8 +1907,9 @@
         "minEngine": 4
       },
       "previews": [
-        "previews/crayon-home-a8656aa3.webp",
-        "previews/crayon-apps-d338c6c4.webp"
+        "previews/crayon-home-92f9f67c.webp",
+        "previews/crayon-inbox-fcf4caf2.webp",
+        "previews/crayon-library-1f5a9557.webp"
       ],
       "price": "$1.99",
       "hot": true,
@@ -1950,8 +1955,9 @@
         "minEngine": 1
       },
       "previews": [
-        "previews/starry-home-78ae8db2.webp",
-        "previews/starry-apps-5149cdd0.webp"
+        "previews/starry-home-81cc052d.webp",
+        "previews/starry-inbox-cf7f8765.webp",
+        "previews/starry-library-a67ab32e.webp"
       ],
       "price": "$1.99",
       "tags": [
@@ -1997,8 +2003,9 @@
         "minEngine": 2
       },
       "previews": [
-        "previews/rubberhose-home-4207d6fb.webp",
-        "previews/rubberhose-apps-7c37ad81.webp"
+        "previews/rubberhose-home-b2bbd496.webp",
+        "previews/rubberhose-inbox-79d920ed.webp",
+        "previews/rubberhose-library-78cf547f.webp"
       ],
       "price": "$1.99",
       "tags": [
@@ -2043,8 +2050,9 @@
         "minEngine": 3
       },
       "previews": [
-        "previews/chubby-home-55a98778.webp",
-        "previews/chubby-apps-e421e3f5.webp"
+        "previews/chubby-home-d3791327.webp",
+        "previews/chubby-inbox-49afd1d1.webp",
+        "previews/chubby-library-49da9413.webp"
       ],
       "price": "$1.99",
       "tags": [
@@ -2087,8 +2095,9 @@
         "minEngine": 1
       },
       "previews": [
-        "previews/cel-home-108be69e.webp",
-        "previews/cel-apps-3703a755.webp"
+        "previews/cel-home-9591d89e.webp",
+        "previews/cel-inbox-26e4f9bd.webp",
+        "previews/cel-library-bc992721.webp"
       ],
       "price": "$1.99",
       "tags": [
@@ -2134,8 +2143,9 @@
         "minEngine": 43
       },
       "previews": [
-        "previews/summit-home-3d3add16.webp",
-        "previews/summit-apps-a5dc29e2.webp"
+        "previews/summit-home-ee61cff4.webp",
+        "previews/summit-inbox-f48b0ab3.webp",
+        "previews/summit-library-63a20e3c.webp"
       ],
       "price": "$1.99",
       "tags": [
@@ -2180,8 +2190,9 @@
         "minEngine": 1
       },
       "previews": [
-        "previews/outrun-home-52ac3626.webp",
-        "previews/outrun-apps-85c25f5f.webp"
+        "previews/outrun-home-3fc1cb6a.webp",
+        "previews/outrun-inbox-419fe82a.webp",
+        "previews/outrun-library-8bdbe8bc.webp"
       ],
       "price": "$1.99",
       "tags": [
@@ -2226,8 +2237,9 @@
         "minEngine": 33
       },
       "previews": [
-        "previews/dustrust-home-dfa02f8e.webp",
-        "previews/dustrust-apps-6fee7946.webp"
+        "previews/dustrust-home-baac9d5d.webp",
+        "previews/dustrust-inbox-f75af3a5.webp",
+        "previews/dustrust-library-45dd144e.webp"
       ],
       "price": "$1.99",
       "tags": [
@@ -2275,8 +2287,9 @@
         "minEngine": 44
       },
       "previews": [
-        "previews/porcelain-home-3403da45.webp",
-        "previews/porcelain-apps-b09d0f4a.webp"
+        "previews/porcelain-home-6aaf0565.webp",
+        "previews/porcelain-inbox-d5038838.webp",
+        "previews/porcelain-library-6de05ab0.webp"
       ],
       "price": "$1.99",
       "tags": [
@@ -2321,8 +2334,9 @@
         "minEngine": 45
       },
       "previews": [
-        "previews/sketchbook-home-e4611469.webp",
-        "previews/sketchbook-apps-54891cf2.webp"
+        "previews/sketchbook-home-53cc01b8.webp",
+        "previews/sketchbook-inbox-c5b550c8.webp",
+        "previews/sketchbook-library-3847de49.webp"
       ],
       "price": "$1.99",
       "tags": [
@@ -2364,8 +2378,9 @@
         "minEngine": 1
       },
       "previews": [
-        "previews/hud-home-71282b96.webp",
-        "previews/hud-apps-1e7d8a73.webp"
+        "previews/hud-home-70163d30.webp",
+        "previews/hud-inbox-c0cd73a4.webp",
+        "previews/hud-library-7e4d38f0.webp"
       ],
       "price": null,
       "tags": [
