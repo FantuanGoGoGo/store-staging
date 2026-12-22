@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "revision": 99,
+  "revision": 100,
   "revoked": [
     "showa",
     "citypop",
@@ -1753,7 +1753,7 @@
       "added": "2026-11-19",
       "previews": [
         "previews/oneui-home-56974b28.webp",
-        "previews/oneui-inbox-b2143b1c.webp",
+        "previews/oneui-inbox-177f69f3.webp",
         "previews/oneui-library-627c5377.webp"
       ],
       "price": null,
@@ -1771,7 +1771,7 @@
       "added": "2026-11-19",
       "previews": [
         "previews/pixel-home-62d96fd6.webp",
-        "previews/pixel-inbox-4a7714c3.webp",
+        "previews/pixel-inbox-1c263590.webp",
         "previews/pixel-library-49aeaa4e.webp"
       ],
       "price": null,
@@ -1815,7 +1815,7 @@
       },
       "previews": [
         "previews/claygarden-home-e0919bc9.webp",
-        "previews/claygarden-inbox-dc58c733.webp",
+        "previews/claygarden-inbox-3328105b.webp",
         "previews/claygarden-library-976e7171.webp"
       ],
       "price": "$1.99",
@@ -1859,7 +1859,7 @@
       },
       "previews": [
         "previews/pillowfight-home-633173bc.webp",
-        "previews/pillowfight-inbox-4d2450c0.webp",
+        "previews/pillowfight-inbox-8a5672ef.webp",
         "previews/pillowfight-library-455552e0.webp"
       ],
       "price": "$1.99",
@@ -1908,7 +1908,7 @@
       },
       "previews": [
         "previews/crayon-home-92f9f67c.webp",
-        "previews/crayon-inbox-fcf4caf2.webp",
+        "previews/crayon-inbox-baee38ef.webp",
         "previews/crayon-library-1f5a9557.webp"
       ],
       "price": "$1.99",
@@ -1956,7 +1956,7 @@
       },
       "previews": [
         "previews/starry-home-81cc052d.webp",
-        "previews/starry-inbox-cf7f8765.webp",
+        "previews/starry-inbox-ab85f2bd.webp",
         "previews/starry-library-a67ab32e.webp"
       ],
       "price": "$1.99",
@@ -2004,7 +2004,7 @@
       },
       "previews": [
         "previews/rubberhose-home-b2bbd496.webp",
-        "previews/rubberhose-inbox-79d920ed.webp",
+        "previews/rubberhose-inbox-a1d90ed2.webp",
         "previews/rubberhose-library-78cf547f.webp"
       ],
       "price": "$1.99",
@@ -2051,7 +2051,7 @@
       },
       "previews": [
         "previews/chubby-home-d3791327.webp",
-        "previews/chubby-inbox-49afd1d1.webp",
+        "previews/chubby-inbox-3cde4628.webp",
         "previews/chubby-library-49da9413.webp"
       ],
       "price": "$1.99",
@@ -2096,7 +2096,7 @@
       },
       "previews": [
         "previews/cel-home-9591d89e.webp",
-        "previews/cel-inbox-26e4f9bd.webp",
+        "previews/cel-inbox-0eaf1012.webp",
         "previews/cel-library-bc992721.webp"
       ],
       "price": "$1.99",
@@ -2144,7 +2144,7 @@
       },
       "previews": [
         "previews/summit-home-ee61cff4.webp",
-        "previews/summit-inbox-f48b0ab3.webp",
+        "previews/summit-inbox-72ea64be.webp",
         "previews/summit-library-63a20e3c.webp"
       ],
       "price": "$1.99",
@@ -2191,7 +2191,7 @@
       },
       "previews": [
         "previews/outrun-home-3fc1cb6a.webp",
-        "previews/outrun-inbox-419fe82a.webp",
+        "previews/outrun-inbox-7025f3f0.webp",
         "previews/outrun-library-8bdbe8bc.webp"
       ],
       "price": "$1.99",
@@ -2238,7 +2238,7 @@
       },
       "previews": [
         "previews/dustrust-home-baac9d5d.webp",
-        "previews/dustrust-inbox-f75af3a5.webp",
+        "previews/dustrust-inbox-93cc2448.webp",
         "previews/dustrust-library-45dd144e.webp"
       ],
       "price": "$1.99",
@@ -2288,7 +2288,7 @@
       },
       "previews": [
         "previews/porcelain-home-6aaf0565.webp",
-        "previews/porcelain-inbox-d5038838.webp",
+        "previews/porcelain-inbox-a94248c2.webp",
         "previews/porcelain-library-6de05ab0.webp"
       ],
       "price": "$1.99",
@@ -2335,7 +2335,7 @@
       },
       "previews": [
         "previews/sketchbook-home-53cc01b8.webp",
-        "previews/sketchbook-inbox-c5b550c8.webp",
+        "previews/sketchbook-inbox-2cd97e46.webp",
         "previews/sketchbook-library-3847de49.webp"
       ],
       "price": "$1.99",
@@ -2379,7 +2379,7 @@
       },
       "previews": [
         "previews/hud-home-70163d30.webp",
-        "previews/hud-inbox-c0cd73a4.webp",
+        "previews/hud-inbox-65808d02.webp",
         "previews/hud-library-7e4d38f0.webp"
       ],
       "price": null,
