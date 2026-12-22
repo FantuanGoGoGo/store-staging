@@ -1,0 +1,57 @@
+{
+  "_doc": "What the store sells and how order (docs/xcore/theme-store-config-recommendation.md). Edit, then run tools/xcore_store/build_store.py (or local_cdn.py publish).",
+  "groups": [
+    "Clean",
+    "Illustrated",
+    "Mood",
+    "Retro",
+    "Ink & print",
+    "Sci-fi & games"
+  ],
+  "folded": [],
+  "picks": [
+    "crayon",
+    "pillowfight"
+  ],
+  "live": [
+    "starry",
+    "cel",
+    "crayon",
+    "rubberhose",
+    "chubby"
+  ],
+  "order": {
+    "Illustrated": [
+      "claygarden",
+      "pillowfight",
+      "crayon",
+      "starry",
+      "rubberhose",
+      "chubby",
+      "cel"
+    ],
+    "Mood": [
+      "summit"
+    ],
+    "Retro": [
+      "outrun",
+      "dustrust"
+    ],
+    "Ink & print": [
+      "porcelain",
+      "sketchbook"
+    ],
+    "Sci-fi & games": [
+      "hud"
+    ],
+    "Clean": [
+      "oneui",
+      "pixel"
+    ]
+  },
+  "auto": {
+    "holidayInSeason": true,
+    "userState": false,
+    "freeFirst": true
+  }
+}
